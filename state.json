@@ -1,0 +1,2414 @@
+{
+  "version": 2,
+  "seen": [
+    {
+      "u": "https://techcrunch.com/2026/07/27/ilya-sutskevers-safe-superintelligence-partners-with-nvidia-to-scale-its-ai-research",
+      "t": "ilya sutskevers safe superintelligence partners with nvidia to scale its ai research",
+      "d": "2026-07-27"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/07/22/odd-january-6-trial-follow-on-copying-experts-report-from-another-case-to-file-it-in-your-case-may-infringe-copyright",
+      "t": "odd january 6 trial follow on copying experts report from another case to file it in your case may infringe copyright",
+      "d": "2026-07-27"
+    },
+    {
+      "u": "https://eurogamer.net/what-sense-to-make-from-id-software-layoffs-microsoft-xbox",
+      "t": "after weeks of layoffs briefings and counter briefings about one of xboxs star developers what sense can we make of the madness at doom dev id software",
+      "d": "2026-07-27"
+    },
+    {
+      "u": "https://longreads.com/2026/07/22/greece-rome-ancient-world",
+      "t": "beyond greece and rome",
+      "d": "2026-07-27"
+    },
+    {
+      "u": "https://newyorker.com/culture/photo-booth/the-white-house-press-corps-in-the-second-trump-era",
+      "t": "the white house press corps in the second trump era",
+      "d": "2026-07-28"
+    },
+    {
+      "u": "https://eurogamer.net/steam-wishlists-gifting-big-updates",
+      "t": "steams latest update finally brings order to the chaos of your wishlist and might even nudge people into buying you some new games",
+      "d": "2026-07-28"
+    },
+    {
+      "u": "https://wired.com/story/airdoctor-coupon-code",
+      "t": "top airdoctor coupon codes for july 2026",
+      "d": "2026-07-28"
+    },
+    {
+      "u": "https://techcrunch.com/2026/07/29/hint-a-new-ai-startup-co-founded-by-martha-stewart-offers-an-ai-assistant-for-homeowners",
+      "t": "hint a new ai startup co founded by martha stewart offers an ai assistant for homeowners",
+      "d": "2026-07-29"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/07/24/liberty-justice-center-files-first-lawsuit-challenging-trumps-massive-new-section-301-tariffs",
+      "t": "liberty justice center files first lawsuit challenging trumps massive new section 301 tariffs",
+      "d": "2026-07-29"
+    },
+    {
+      "u": "https://newyorker.com/culture/infinite-scroll/the-department-of-labored-content",
+      "t": "trumps cabinet has joined tiktok and its not great",
+      "d": "2026-07-29"
+    },
+    {
+      "u": "https://rockpapershotgun.com/toxic-yuri-story-kaschei-is-a-marvelous-free-visual-novel-that-turns-your-downloads-folder-into-a-little-labyrinth-of-mirrors",
+      "t": "toxic yuri story kaschei is a marvelous free visual novel that turns your downloads folder into a little labyrinth of mirrors",
+      "d": "2026-07-29"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/07/29/rebekah-jones-claimed-2020-florida-health-department-covid-19-whistle-blower-loses-lawsuit-over-firing",
+      "t": "rebekah jones claimed 2020 florida health department covid 19 whistle blower loses lawsuit over firing",
+      "d": "2026-07-30"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/10/furious-tv-review-hulu",
+      "t": "furious is a crime drama for a post epstein world",
+      "d": "2026-07-30"
+    },
+    {
+      "u": "https://pcgamer.com/hardware/steam-machines/steam-machine-reservation-queue-should-be-caught-up-by-the-end-of-2026-valve-says",
+      "t": "steam machine reservation queue should be caught up by the end of 2026 valve says",
+      "d": "2026-07-30"
+    },
+    {
+      "u": "https://techcrunch.com/2026/07/30/forward-deployed-engineers-are-the-ai-industrys-latest-talent-obsession",
+      "t": "forward deployed engineers are the ai industrys latest talent obsession",
+      "d": "2026-07-30"
+    },
+    {
+      "u": "https://newyorker.com/culture/the-current-cinema/the-samurai-and-the-prisoner-fits-a-war-epic-into-an-elegant-puzzle-box",
+      "t": "the samurai and the prisoner fits a war epic into an elegant puzzle box",
+      "d": "2026-07-31"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/07/27/justices-kagan-and-barrett-on-the-scotus-leaks",
+      "t": "justices kagan and barrett on the scotus leaks",
+      "d": "2026-07-31"
+    },
+    {
+      "u": "https://rockpapershotgun.com/reported-lead-of-obsidians-new-fallout-game-wants-you-to-feel-a-sense-of-agony-when-playing-an-rpg-rather-than-being-an-all-powerful-god-splatterer",
+      "t": "reported lead of obsidians new fallout game wants you to feel a sense of agony when playing an rpg rather than being an all powerful god splatterer",
+      "d": "2026-07-31"
+    },
+    {
+      "u": "https://wired.com/story/chinese-ai-researchers-are-finding-their-voice-on-x",
+      "t": "chinese ai researchers are finding their voice on x",
+      "d": "2026-07-31"
+    },
+    {
+      "u": "https://github.com/BurntSushi/ripgrep/issues/3494",
+      "t": "x86 64 unknown linux musl binaries occasionally segfault during very large searches issue 3494 burntsushi ripgrep",
+      "d": "2026-08-01"
+    },
+    {
+      "u": "https://jurist.org/news/2026/07/international-rights-group-calls-for-the-immediate-release-of-vietnam-political-activist",
+      "t": "international rights group calls for the immediate release of vietnam political activist",
+      "d": "2026-08-01"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/10/teenage-sex-and-death-at-camp-miasma-movie-review",
+      "t": "in teenage sex and death at camp miasma desire and terror meet",
+      "d": "2026-08-01"
+    },
+    {
+      "u": "https://polygon.com/spider-man-trilogy-leaving-netflix-sam-raimi",
+      "t": "say goodbye to one of the most influential suphero trilogy of the century leaving netflix",
+      "d": "2026-08-01"
+    },
+    {
+      "u": "https://theverge.com/report/974226/angela-nissel-interview-good-grief-pass-the-bread-mom-is-dead",
+      "t": "angela nissel faces down grief with a laugh",
+      "d": "2026-08-02"
+    },
+    {
+      "u": "https://eurogamer.net/xbox-game-advertising-insider-affordability",
+      "t": "xbox rolls out ad supported game streaming test for its insider programs as hardware supply and affordability crisis rages on",
+      "d": "2026-08-02"
+    },
+    {
+      "u": "https://newyorker.com/books/flash-fiction/one-and-no-one-gabriel-winslow-yost",
+      "t": "one and no one by gabriel winslow yost",
+      "d": "2026-08-02"
+    },
+    {
+      "u": "https://jurist.org/news/2026/08/european-commission-announces-ai-companies-to-face-tighter-eu-oversight-over-deepfakes-and-cyber-threats",
+      "t": "european commission tightens oversight on ai companies to combat deepfakes and cyber threats",
+      "d": "2026-08-02"
+    },
+    {
+      "u": "https://jurist.org/news/2026/08/amnesty-international-calls-global-extreme-heat-a-human-rights-emergency",
+      "t": "amnesty international calls global extreme heat a human rights emergency",
+      "d": "2026-08-03"
+    },
+    {
+      "u": "https://wafer.ai/blog/kimi-k3-mi355x",
+      "t": "is memory the moat wafer",
+      "d": "2026-08-03"
+    },
+    {
+      "u": "https://newyorker.com/books/this-week-in-fiction/rachel-yoder-08-10-26",
+      "t": "rachel yoder on a mennonite childhood and a story about the devil",
+      "d": "2026-08-03"
+    },
+    {
+      "u": "https://pcgamer.com/games/get-more-than-100-games-for-just-usd10-in-a-new-bundle-supporting-laid-off-game-devs",
+      "t": "get more than 100 games for just 10 in a new bundle supporting laid off game devs",
+      "d": "2026-08-03"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/10/extra-extra-read-all-about-it-again",
+      "t": "extra extra read all about it again",
+      "d": "2026-08-04"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/03/schools-owe-no-legal-duty-to-former-students-to-investigate-allegations-of-past-abuse",
+      "t": "schools owe no legal duty to former students to investigate allegations of past abuse",
+      "d": "2026-08-04"
+    },
+    {
+      "u": "https://cnbc.com/2026/08/04/us-has-used-virtually-all-of-its-long-range-precision-missiles-report.html",
+      "t": "u s has used virtually all of its long range precision missiles during iran war reuters",
+      "d": "2026-08-04"
+    },
+    {
+      "u": "https://eurogamer.net/gears-of-war-e-day-horde-siege-impressions",
+      "t": "gears of war e days new horde may be the games most interesting mode but it left me with more questions than answers",
+      "d": "2026-08-04"
+    },
+    {
+      "u": "https://techcrunch.com/2026/08/05/shopify-says-ai-search-is-driving-more-traffic-and-sales-not-replacing-google",
+      "t": "shopify says ai search is driving more traffic and sales not replacing google",
+      "d": "2026-08-05"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/03/journal-of-free-speech-law-jawboning-as-collaborative-governance-by-daniel-browning",
+      "t": "journal of free speech law jawboning as collaborative governance by daniel browning",
+      "d": "2026-08-05"
+    },
+    {
+      "u": "https://pcgamer.com/games/life-sim/fields-of-mistria-juniper-best-gifts-romance",
+      "t": "juniper romance walkthrough all the best gifts for the arrogant witch in fields of mistria",
+      "d": "2026-08-05"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/what-my-life-would-be-like-if-all-of-those-spam-texts-were-legit",
+      "t": "what my life would be like if all of those spam texts were legit",
+      "d": "2026-08-05"
+    },
+    {
+      "u": "https://newyorker.com/news/the-lede/max-millers-victim-mentality",
+      "t": "max millers victim mentality",
+      "d": "2026-08-06"
+    },
+    {
+      "u": "https://rockpapershotgun.com/the-sunday-papers-820",
+      "t": "the sunday papers",
+      "d": "2026-08-06"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/03/gordon-darby-renews-attempt-to-commandeer-new-hampshire-through-the-clean-air-act",
+      "t": "gordon darby renews attempt to commandeer new hampshire through the clean air act",
+      "d": "2026-08-06"
+    },
+    {
+      "u": "https://sec.gov/Archives/edgar/data/1795071/000179507126000002/xslFormDX01/primary_doc.xml",
+      "t": "sec form d",
+      "d": "2026-08-06"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/10/robb-moss-is-still-going-with-the-flow",
+      "t": "robb moss is still going with the flow",
+      "d": "2026-08-07"
+    },
+    {
+      "u": "https://rockpapershotgun.com/repair-sick-robots-and-contemplate-the-role-of-healthcare-providers-in-the-deeply-textured-pixel-art-cyberpunk-visual-novel-all-our-broken-parts",
+      "t": "repair sick robots and contemplate the role of healthcare providers in the deeply textured pixel art cyberpunk visual novel all our broken parts",
+      "d": "2026-08-07"
+    },
+    {
+      "u": "https://wired.com/review/samsung-g8-g80hs",
+      "t": "the world isnt ready for 6k gaming monitors",
+      "d": "2026-08-07"
+    },
+    {
+      "u": "https://newyorker.com/culture/critics-notebook/ariana-grande-and-the-disappointment-of-diagnosis",
+      "t": "ariana grande and the disappointment of diagnosis",
+      "d": "2026-08-08"
+    },
+    {
+      "u": "https://pcgamer.com/hardware/controllers/the-humble-wii-nunchuck-has-been-turned-into-a-video-editing-tool-because-its-one-of-the-most-ergonomic-things-ever-made",
+      "t": "the humble wii nunchuck has been turned into a video editing tool because its one of the most ergonomic things ever made",
+      "d": "2026-08-08"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/05/stop-talking-to-me-order-against-ex-landlord-who-kept-texting-ex-tenant-about-covid-vaccines",
+      "t": "stop talking to me order against ex landlord who kept texting ex tenant about covid vaccines",
+      "d": "2026-08-08"
+    },
+    {
+      "u": "https://wired.com/story/hp-coupon-code",
+      "t": "top hp coupon codes and deals august 2026",
+      "d": "2026-08-08"
+    },
+    {
+      "u": "https://wired.com/story/bh-photo-coupon",
+      "t": "b h photo promo codes and deals this august 2026",
+      "d": "2026-08-09"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/06/supreme-court-term-to-start-hot",
+      "t": "supreme court term to start hot",
+      "d": "2026-08-09"
+    },
+    {
+      "u": "https://pcgamer.com/games/fps/john-romero-says-id-software-once-sold-empty-doom-boxes-to-taiwanese-pirates-so-fans-there-could-have-legit-copies-for-us-it-was-distribution",
+      "t": "john romero says id software once sold empty doom boxes to taiwanese pirates so fans there could have legit copies for us it was distribution",
+      "d": "2026-08-09"
+    },
+    {
+      "u": "https://nautil.us/taxi-drivers-rarely-die-of-alzheimers-how-complex-mental-maps-and-spatial-reasoning-protect-your-brain-1283501",
+      "t": "taxi drivers rarely die of alzheimers how complex mental maps and spatial reasoning protect your brain",
+      "d": "2026-08-09"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/06/no-religious-exemption-from-forum-selection-clause-in-employment-agreement",
+      "t": "no religious exemption from forum selection clause in employment agreement",
+      "d": "2026-08-10"
+    },
+    {
+      "u": "https://wired.com/story/nike-promo-code",
+      "t": "top nike promo codes 30 off for august 2026",
+      "d": "2026-08-10"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/17/the-worlds-borough-gets-a-new-slogan",
+      "t": "the worlds borough gets a new slogan",
+      "d": "2026-08-10"
+    },
+    {
+      "u": "https://eurogamer.net/marvel-tokon-fighting-souls-pc-problems-stuttering-lag",
+      "t": "marvel tokon fighting souls suffers from widespread pc issues at launch with reports of stuttering and netcode problems running amok",
+      "d": "2026-08-10"
+    },
+    {
+      "u": "https://wired.com/story/the-rise-of-the-1-am-job-interview",
+      "t": "the rise of the 1 am job interview",
+      "d": "2026-08-11"
+    },
+    {
+      "u": "https://newyorker.com/news/the-financial-page/what-does-the-humbling-of-leopold-aschenbrenner-mean-for-the-ai-bubble",
+      "t": "what does the humbling of leopold aschenbrenner mean for the a i bubble",
+      "d": "2026-08-11"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/11/how-many-more-jason-ardays-are-there",
+      "t": "how many more jason ardays are there",
+      "d": "2026-08-11"
+    },
+    {
+      "u": "https://pcgamer.com/hardware/gaming-mice/mmo-heads-rejoice-razer-is-bringing-out-the-naga-v3-pro-with-upgraded-switches-loads-of-customizability-and-a-ridiculous-dpi",
+      "t": "mmo heads rejoice razer is bringing out the naga v3 pro with upgraded switches loads of customizability and a ridiculous dpi",
+      "d": "2026-08-11"
+    },
+    {
+      "u": "https://wired.com/story/breville-promo-code",
+      "t": "top breville promo codes 700 off this august 2026",
+      "d": "2026-08-12"
+    },
+    {
+      "u": "https://newyorker.com/books/this-week-in-fiction/emma-cline-08-17-26",
+      "t": "emma cline on rendering the human experience",
+      "d": "2026-08-12"
+    },
+    {
+      "u": "https://eurogamer.net/club-soko-impressions-cartoonishly-dark-sokoban-puzzle-game",
+      "t": "club soko is cartoonishly dark puzzle game thats both splattered with beer and ive realised a totally wonderful twist on the genre",
+      "d": "2026-08-12"
+    },
+    {
+      "u": "https://pcgamer.com/games/action/a-long-lost-lord-of-the-rings-action-rpg-makes-a-surprise-return-to-steam",
+      "t": "a long lost lord of the rings action rpg makes a surprise return to steam",
+      "d": "2026-08-13"
+    },
+    {
+      "u": "https://nautil.us/the-quest-to-understand-the-forgotten-psychedelic-1283763",
+      "t": "the quest to understand the forgotten psychedelic",
+      "d": "2026-08-13"
+    },
+    {
+      "u": "https://techcrunch.com/2026/08/13/flock-says-its-new-tool-will-help-identify-police-abuse-but-hasnt-explained-how-it-works",
+      "t": "flock says its new tool will help identify police abuse but hasnt explained how it works",
+      "d": "2026-08-13"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/11/klein-and-thompsons-abudance-shows-abundant-lack-of-introspection",
+      "t": "klein and thompsons abundance shows abundant lack of introspection",
+      "d": "2026-08-13"
+    },
+    {
+      "u": "https://jurist.org/news/2026/08/india-dispatch-supreme-court-clarifies-student-protest-order-exposing-ad-hoc-policing-of-dissent",
+      "t": "india dispatch supreme court clarifies student protest order exposing flawed policing of dissent",
+      "d": "2026-08-14"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/17/the-many-masks-of-dan-hoyle",
+      "t": "the many masks of dan hoyle",
+      "d": "2026-08-14"
+    },
+    {
+      "u": "https://pcgamer.com/games/third-person-shooter/arc-raiders-next-major-update-will-present-players-with-a-new-high-level-challenge-with-a-frozen-map-and-arcs-which-will-challenge-the-ways-youve-learned-to-move",
+      "t": "arc raiders next major update will present players with a new high level challenge with a frozen map and arcs which will challenge the ways youve learned to move",
+      "d": "2026-08-14"
+    },
+    {
+      "u": "https://wired.com/story/acer-promo-code",
+      "t": "acer promo codes 40 off",
+      "d": "2026-08-14"
+    },
+    {
+      "u": "https://eurogamer.net/fire-emblem-fortunes-weave-preview",
+      "t": "20 hours in i cannot believe the scale complexity and ambition of fire emblem fortunes weave especially given its paltry switch 2 file size",
+      "d": "2026-08-15"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/help-im-a-narrator-stuck-in-the-calm-dot-com-meditation-app",
+      "t": "help im a narrator stuck in the calm com meditation app",
+      "d": "2026-08-15"
+    },
+    {
+      "u": "https://bbc.com/news/articles/ce97mm3vvemo",
+      "t": "count binface receives over a quarter of votes in clacton by election",
+      "d": "2026-08-15"
+    },
+    {
+      "u": "https://wired.com/story/unitree-influencer-4-foot-robot-from-china",
+      "t": "the next big influencer is this 4 foot tall robot from china",
+      "d": "2026-08-16"
+    },
+    {
+      "u": "https://pcgamer.com/hardware/graphics-cards/weve-been-tracking-graphics-card-prices-for-exactly-one-year-and-its-never-been-worse-than-this",
+      "t": "weve been tracking graphics card prices for exactly one year and its never been worse than this",
+      "d": "2026-08-16"
+    },
+    {
+      "u": "https://newyorker.com/culture/pop-music/phoebe-bridgers-comes-back-to-earth",
+      "t": "phoebe bridgers comes back to earth",
+      "d": "2026-08-16"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/15/israeli-settler-terrorists-unjustly-expel-west-bank-palestinians-from-their-land",
+      "t": "israeli settler terrorists unjustly expel west bank palestinians from their land",
+      "d": "2026-08-16"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/24/move-over-aaron-judge-the-real-yankees-mvp-is-george-costanza",
+      "t": "move over aaron judge the real yankees m v p is george costanza",
+      "d": "2026-08-17"
+    },
+    {
+      "u": "https://eurogamer.net/marvel-tokon-pc-problems-strange-fixes",
+      "t": "as developer arc system works promises a fix marvel to kons suffering pc players are creating some bizarre home remedies for its dire performance woes",
+      "d": "2026-08-17"
+    },
+    {
+      "u": "https://ysph.yale.edu/news-article/universal-health-coverage-could-save-one-trillion-dollars-and-114000-lives-every-year",
+      "t": "universal health coverage could save 1 trillion and 114 000 lives every year yale study projects",
+      "d": "2026-08-17"
+    },
+    {
+      "u": "https://eurogamer.net/the-king-is-watching-impressions",
+      "t": "i find new concepts in every run of the king is watching a mix of city builder and tower defence game that revels in magic menace and distraction",
+      "d": "2026-08-18"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/once-upon-a-time-storytelling-in-learning-resources-v-trump",
+      "t": "once upon a time storytelling in learning resources v trump",
+      "d": "2026-08-18"
+    },
+    {
+      "u": "https://fairphone.com/nl/stories/the-fairphone-gen-6-is-all-about-giving-you-more",
+      "t": "the fairphone gen 6 is all about giving you more",
+      "d": "2026-08-18"
+    },
+    {
+      "u": "https://newyorker.com/culture/critics-notebook/the-wealth-and-glam-of-the-hamptons-looks-almost-quaint",
+      "t": "the wealth and glam of the hamptons looks almost quaint",
+      "d": "2026-08-18"
+    },
+    {
+      "u": "https://wired.com/review/google-pixel-watch-5",
+      "t": "googles pixel watch 5 pumps up its fitness smarts",
+      "d": "2026-08-19"
+    },
+    {
+      "u": "https://rockpapershotgun.com/gta-6-footage-once-again-appears-to-leak-online-this-time-because-of-a-group-that-wants-games-like-the-crew-to-have-offline-modes-and-the-end-of-digital-preorders",
+      "t": "gta 6 footage once again appears to leak online this time because of a group that wants games like the crew to have offline modes and the end of digital preorders",
+      "d": "2026-08-19"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/24/new-yorks-hottest-club-is-the-jacob-riis-bathhouse",
+      "t": "new yorks hottest club is the jacob riis bathhouse",
+      "d": "2026-08-19"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/18/voter-ignorance-and-confusion-caused-by-candidates-with-similar-names",
+      "t": "voter ignorance and the problem of confusion caused by candidates with similar names updated",
+      "d": "2026-08-19"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/understanding-the-courts-next-major-case-on-asylum-seekers-wassily-v-blanche",
+      "t": "understanding the courts next major case on asylum seekers wassily v blanche",
+      "d": "2026-08-20"
+    },
+    {
+      "u": "https://pcgamer.com/gaming-industry/industry-legend-warren-spector-is-retiring-im-feeling-like-ive-done-what-i-set-out-to-do",
+      "t": "industry legend warren spector is retiring im feeling like ive done what i set out to do",
+      "d": "2026-08-20"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/24/where-theres-smoke-theres-fire-towers",
+      "t": "where theres smoke theres fire towers",
+      "d": "2026-08-20"
+    },
+    {
+      "u": "https://longreads.com/2026/08/14/romance-dating-decline",
+      "t": "the great romance slump",
+      "d": "2026-08-21"
+    },
+    {
+      "u": "https://annas-archive.gl/blog/physical-destruction.html",
+      "t": "ai companies destroy physical books lets scan rare books before its too late",
+      "d": "2026-08-21"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/florida-republicans-bring-census-bureau-challenge-to-the-supreme-court",
+      "t": "florida republicans bring census bureau challenge to the supreme court",
+      "d": "2026-08-21"
+    },
+    {
+      "u": "https://rockpapershotgun.com/fallout-4-and-skyrim-updates-are-imminent-just-as-ive-modded-up-the-latter-for-the-first-time-in-ages",
+      "t": "im not saying bethesda are trolling me specifically but fallout 4 and skyrim updates are imminent just as ive modded up the latter for the first time in ages",
+      "d": "2026-08-21"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/08/24/the-yahoo-boys-unsayable-sunrise-skin-contact",
+      "t": "briefly noted book reviews",
+      "d": "2026-08-22"
+    },
+    {
+      "u": "https://techcrunch.com/2026/08/21/nvidia-just-showed-that-the-harness-not-the-ai-model-is-now-the-real-hero",
+      "t": "nvidia just showed that the harness not the ai model is now the real hero",
+      "d": "2026-08-22"
+    },
+    {
+      "u": "https://pcgamer.com/games/grand-theft-auto/us-army-confirms-its-offering-4-days-to-play-gta-6-to-soldiers-who-reenlist-for-at-least-2-years",
+      "t": "us army confirms its offering 4 days to play gta 6 to soldiers who reenlist for at least 2 years",
+      "d": "2026-08-22"
+    },
+    {
+      "u": "https://rockpapershotgun.com/latest-alleged-gta-6-leak-risks-tarnishing-the-reputation-of-our-communities-say-stop-killing-games-after-hackers-claim-pro-consumer-motivations",
+      "t": "latest alleged gta 6 leak risks tarnishing the reputation of our communities say stop killing games after hackers claim pro consumer motivations",
+      "d": "2026-08-23"
+    },
+    {
+      "u": "https://wired.com/story/metas-big-reckoning-is-here",
+      "t": "metas big reckoning is here",
+      "d": "2026-08-23"
+    },
+    {
+      "u": "https://nautil.us/are-you-in-danger-of-becoming-a-robot-1284114",
+      "t": "are you in danger of becoming a robot",
+      "d": "2026-08-23"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/23/trump-imposes-harmful-and-illegal-section-338-tariffs-against-many-canadian-imports",
+      "t": "trump imposes harmful and illegal section 338 tariffs against many canadian imports",
+      "d": "2026-08-23"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/the-courts-clearly-established-problem",
+      "t": "the courts clearly established problem",
+      "d": "2026-08-24"
+    },
+    {
+      "u": "https://eurogamer.net/the-sinking-city-2-now-playing",
+      "t": "the sinking city 2 ditches the thinky stuff for resident evil style horror but im yet to decide if this expert mystery developers latest is truly better for it",
+      "d": "2026-08-24"
+    },
+    {
+      "u": "https://newyorker.com/culture/the-food-scene/consider-the-oyster-bar",
+      "t": "consider the oyster bar",
+      "d": "2026-08-24"
+    },
+    {
+      "u": "https://techcrunch.com/2026/08/24/brake-problems-in-gm-evs-draw-greater-federal-scrutiny",
+      "t": "brake problems in gm evs draw greater federal scrutiny",
+      "d": "2026-08-24"
+    },
+    {
+      "u": "https://wired.com/review/saily-ultra-esim",
+      "t": "the saily ultra esim is a great perk packed choice for globetrotters",
+      "d": "2026-08-25"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/21/intern-actually-a-project-veritas-undercover-plant-in-political-organization-didnt-have-fiduciary-duty-to-organization",
+      "t": "intern actually a project veritas undercover plant in political organization didnt have fiduciary duty to organization",
+      "d": "2026-08-25"
+    },
+    {
+      "u": "https://rockpapershotgun.com/i-love-the-dark-soulful-architecture-of-the-canon-of-balls-a-rolling-open-world-game-inspired-by-sega-fumito-ueda-and-minecraft-parkour",
+      "t": "i love the dark soulful architecture of the canon of balls a rolling open world game inspired by sega fumito ueda and minecraft parkour",
+      "d": "2026-08-25"
+    },
+    {
+      "u": "https://newyorker.com/culture/critics-notebook/what-natalie-harp-carries",
+      "t": "what natalie harp carries",
+      "d": "2026-08-25"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/25/justice-department-opines-that-federal-law-allows-carrying-guns-in-post-offices-for-self-defense",
+      "t": "justice department opines that federal law allows carrying guns in post offices for self defense",
+      "d": "2026-08-26"
+    },
+    {
+      "u": "https://newyorker.com/books/flash-fiction/every-weekday-at-445-pm-libby-flores",
+      "t": "every weekday at 4 45 p m by libby flores",
+      "d": "2026-08-26"
+    },
+    {
+      "u": "https://arstechnica.com/security/2026/08/terabytes-of-credentials-leaked-in-massive-supply-chain-attack",
+      "t": "terabytes of credentials leaked in massive supply chain attack",
+      "d": "2026-08-26"
+    },
+    {
+      "u": "https://pcgamer.com/games/rpg/solasta-2-is-getting-multiplayer-and-warlocks-in-its-next-update",
+      "t": "solasta 2 is getting multiplayer and warlocks in its next update",
+      "d": "2026-08-26"
+    },
+    {
+      "u": "https://nautil.us/dolly-parton-science-icon-1284482",
+      "t": "dolly parton science icon nautilus",
+      "d": "2026-08-27"
+    },
+    {
+      "u": "https://theguardian.com/film/2026/aug/26/tim-curry-dies-rocky-horror-show-stephen-king-it-legend-film",
+      "t": "tim curry star of the rocky horror picture show and stephen kings it dies aged 80",
+      "d": "2026-08-27"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/26/high-schools-ordering-parents-to-remove-pink-xx-protest-wristbands-at-girls-soccer-game-likely-violated-first-amendment",
+      "t": "high schools ordering parents to remove pink xx protest wristbands at girls soccer game likely violated first amendment",
+      "d": "2026-08-27"
+    },
+    {
+      "u": "https://rockpapershotgun.com/do-a-literal-monster-mash-in-dance-of-theseus-a-strangely-undisgusting-blend-of-plastic-surgery-and-balatro-style-fashion-battles",
+      "t": "do a literal monster mash in dance of theseus a strangely undisgusting blend of plastic surgery and balatro style fashion battles",
+      "d": "2026-08-27"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/remedies-for-a-constitutional-crisis",
+      "t": "remedies for a constitutional crisis harvard law review",
+      "d": "2026-08-28"
+    },
+    {
+      "u": "https://nautil.us/how-much-of-a-problem-is-ais-water-use-1284519",
+      "t": "how much of a problem is ais water use nautilus",
+      "d": "2026-08-28"
+    },
+    {
+      "u": "https://rockpapershotgun.com/stalker-2-gets-serious-performance-and-visual-upgrades-with-its-20-update-testing-confirms-polishing-up-one-of-the-biggest-flawed-gems-in-fps-games",
+      "t": "stalker 2 gets serious performance and visual upgrades with its 2 0 update testing confirms polishing up one of the biggest flawed gems in fps games",
+      "d": "2026-08-28"
+    },
+    {
+      "u": "https://theverge.com/ai-artificial-intelligence/985597/jensen-huang-says-nvidia-achieved-senseless-agi",
+      "t": "jensen huang says nvidia achieved agi again not that it matters",
+      "d": "2026-08-28"
+    },
+    {
+      "u": "https://eurogamer.net/modern-warfare-4-beta-day-1-update-footstep-audio-weapon-balance",
+      "t": "modern warfare 4 betas first update is live adding a new map mode and toned down footsteps",
+      "d": "2026-08-29"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/26/a-wall-of-separation-between-lgb-and-t",
+      "t": "a wall of separation between lgb and t",
+      "d": "2026-08-29"
+    },
+    {
+      "u": "https://newyorker.com/books/what-were-reading/the-books-behind-peter-hellers-the-dog-stars",
+      "t": "the books behind peter hellers the dog stars",
+      "d": "2026-08-29"
+    },
+    {
+      "u": "https://four.htmx.org/announcements/2026-08-28-htmx-4.0.0-is-released",
+      "t": "htmx 4 0 0 has been released",
+      "d": "2026-08-29"
+    },
+    {
+      "u": "https://longreads.com/2026/08/28/conservation-africa-wild-dogs-genetics",
+      "t": "africas wild dogs are the most hated carnivores on the continent heres why some conservationists are saving them anyway",
+      "d": "2026-08-30"
+    },
+    {
+      "u": "https://rockpapershotgun.com/solve-a-mountain-mystery-via-the-medium-of-creepy-cards-in-hillthorn-which-has-an-excellent-demo",
+      "t": "solve a mountain mystery via the medium of creepy cards in hillthorn which has an excellent demo",
+      "d": "2026-08-30"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/08/25/5-years-of-the-journal-of-free-speech-law-150-published-articles",
+      "t": "5 years of the journal of free speech law 150 published articles",
+      "d": "2026-08-30"
+    },
+    {
+      "u": "https://wired.com/story/hotels-com-coupon",
+      "t": "top hotels com coupon codes for september 2026",
+      "d": "2026-08-30"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/supreme-court-allows-construction-on-white-house-ballroom-to-continue",
+      "t": "supreme court allows construction on white house ballroom to continue",
+      "d": "2026-08-31"
+    },
+    {
+      "u": "https://eurogamer.net/call-of-duty-modern-warfare-4-beta-second-weekend-major-patch-steam-numbers",
+      "t": "call of duty modern warfare 4 beta steam numbers havent budged in the second weekend despite warzones arrival and transformative patch",
+      "d": "2026-08-31"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/07/where-to-get-fire-outfits-for-burning-man",
+      "t": "where to get fire outfits for burning man",
+      "d": "2026-08-31"
+    },
+    {
+      "u": "https://theregister.com/security/2026/08/30/turns-out-brits-would-quite-like-their-private-messages-to-stay-private/5292994",
+      "t": "turns out brits would quite like their private messages to stay private",
+      "d": "2026-08-31"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/what-the-public-thinks-of-the-supreme-court",
+      "t": "what the public thinks of the supreme court",
+      "d": "2026-09-01"
+    },
+    {
+      "u": "https://arstechnica.com/gaming/2026/08/a-12tb-steam-teraleak-spills-more-than-a-decade-of-lost-pc-gaming-history",
+      "t": "a 12tb steam teraleak spills more than a decade of lost pc gaming history",
+      "d": "2026-09-01"
+    },
+    {
+      "u": "https://nautil.us/how-a-psychic-horse-named-clever-hans-changed-the-way-we-do-science-1284622",
+      "t": "how a psychic horse named clever hans changed the way we do science nautilus",
+      "d": "2026-09-01"
+    },
+    {
+      "u": "https://pcgamer.com/games/rpg/fables-story-will-be-15-20-hours-long-according-to-its-game-director-although-the-games-life-systems-are-limitless",
+      "t": "fables story will be 15 20 hours long according to its game director although the games life systems are limitless",
+      "d": "2026-09-01"
+    },
+    {
+      "u": "https://techcrunch.com/2026/09/02/google-spared-from-ad-business-breakup-but-judge-orders-changes-to-how-it-operates",
+      "t": "google spared from ad business breakup but judge orders changes to how it operates",
+      "d": "2026-09-02"
+    },
+    {
+      "u": "https://scotusblog.com/2026/08/trump-administration-asks-justices-to-consider-key-border-policy",
+      "t": "trump administration asks justices to consider key border policy",
+      "d": "2026-09-02"
+    },
+    {
+      "u": "https://rockpapershotgun.com/active-development-on-league-of-legends-fighting-game-spinoff-2xko-will-be-coming-to-an-end-at-the-end-of-the-year",
+      "t": "active development on league of legends fighting game spinoff 2xko will be coming to an end at the end of the year",
+      "d": "2026-09-02"
+    },
+    {
+      "u": "https://nautil.us/why-do-male-chimpanzees-throw-rocks-at-the-same-trees-for-more-than-a-decade-1284704",
+      "t": "why do male chimpanzees throw rocks at the same trees for more than a decade nautilus",
+      "d": "2026-09-02"
+    },
+    {
+      "u": "https://theverge.com/tech/985009/tecno-bezelless-concept-phone-ifa",
+      "t": "i held the first truly bezel free phone",
+      "d": "2026-09-03"
+    },
+    {
+      "u": "https://rockpapershotgun.com/in-dungeon-settlers-you-build-a-colony-on-top-of-a-teeming-rpg-labyrinth-in-a-trim-take-on-rimworld",
+      "t": "in dungeon settlers you build a colony on top of a teeming rpg labyrinth in a trim take on rimworld",
+      "d": "2026-09-03"
+    },
+    {
+      "u": "https://newyorker.com/books/what-were-reading/five-great-campus-novels",
+      "t": "five great campus novels",
+      "d": "2026-09-03"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/02/third-circuit-rejects-facial-challenge-to-ban-on-nonimmigrant-aliens-gun-possession",
+      "t": "third circuit rejects facial challenge to ban on nonimmigrant aliens gun possession",
+      "d": "2026-09-03"
+    },
+    {
+      "u": "https://longreads.com/2026/08/31/rachel-entrekin-ultramarathon-competition-women",
+      "t": "rachel entrekin is ready to take whats hers",
+      "d": "2026-09-04"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/03/my-new-usa-today-article-on-dangerous-similarities-between-democratic-socialists-and-maga-nationalists",
+      "t": "my new usa today article on dangerous similarities between democratic socialists and maga nationalists",
+      "d": "2026-09-04"
+    },
+    {
+      "u": "https://wired.com/story/dermstore-promo-code",
+      "t": "dermstore coupons 25 off for 2026",
+      "d": "2026-09-04"
+    },
+    {
+      "u": "https://eurogamer.net/monster-hunter-wilds-ascendance-boost-weapons",
+      "t": "capcom quietly releases new trailers for monster hunter wilds ascendance dlc teasing some pretty big changes to how all 14 weapon types are going to work",
+      "d": "2026-09-04"
+    },
+    {
+      "u": "https://abc.net.au/news/2026-09-04/why-the-netherlands-moved-its-gold-from-us-and-canada/107111990",
+      "t": "why the netherlands pulled 86 tonnes of gold from us central bank",
+      "d": "2026-09-05"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/03/puerto-rico-has-rational-basis-for-allowing-only-two-genders-for-birth-certificate-gender-changes",
+      "t": "puerto rico has rational basis for allowing only two genders for birth certificate gender changes",
+      "d": "2026-09-05"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/14/the-anti-ai-ad-ad-campaign",
+      "t": "the anti a i ad ad campaign",
+      "d": "2026-09-05"
+    },
+    {
+      "u": "https://pcgamer.com/games/action/onimusha-leather-tempered-iron-materials-grind-red-souls",
+      "t": "sick of grinding for upgrade materials like leather and iron in onimusha way of the sword good news you can buy a lot of them",
+      "d": "2026-09-05"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/montesquieus-day-in-court-appendix",
+      "t": "appendix to montesquieus day in court recovering a classical understanding of separated powers harvard law review",
+      "d": "2026-09-06"
+    },
+    {
+      "u": "https://wired.com/story/create-custom-windows-11-notifications-to-remind-yourself-of-anything",
+      "t": "create custom windows 11 notifications to remind yourself of anything",
+      "d": "2026-09-06"
+    },
+    {
+      "u": "https://newyorker.com/culture/infinite-scroll/the-unique-horrors-of-ai-food-slop",
+      "t": "the unique horrors of a i food slop",
+      "d": "2026-09-06"
+    },
+    {
+      "u": "https://rockpapershotgun.com/we-ended-up-kind-of-cornered-there-mortal-shell-2-devs-say-they-didnt-intend-to-lock-everybody-out-by-disabling-achievements-for-slayer-seal-easy-mode-users",
+      "t": "we ended up kind of cornered there mortal shell 2 devs say they didnt intend to lock everybody out by disabling achievements for slayer seal easy mode users",
+      "d": "2026-09-06"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/14/tom-sachs-channels-chanel",
+      "t": "tom sachs channels chanel",
+      "d": "2026-09-07"
+    },
+    {
+      "u": "https://pcgamer.com/gaming-industry/steam-week-in-review-54-idle-games-released-on-steam-last-week-and-many-look-eerily-similar",
+      "t": "steam week in review 54 idle games released on steam last week and many look eerily similar",
+      "d": "2026-09-07"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/01/school-can-control-what-flags-schoolteachers-hang-on-classroom-walls",
+      "t": "school can control what flags schoolteachers hang on classroom walls",
+      "d": "2026-09-07"
+    },
+    {
+      "u": "https://wired.com/story/every-samsung-galaxy-phone-comes-with-this-unique-add-on",
+      "t": "every samsung galaxy phone comes with this unique add on",
+      "d": "2026-09-07"
+    },
+    {
+      "u": "https://arstechnica.com/tech-policy/2026/08/heres-a-balm-if-the-idea-of-destroying-books-to-train-ai-breaks-your-heart",
+      "t": "booksellers suspect ai firms are buying and then destroying rare books",
+      "d": "2026-09-08"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/02/an-unopposed-grant-of-sealing-carries-little-weight-in-a-contested-posture",
+      "t": "a n unopposed grant of sealing carries little weight in a contested posture",
+      "d": "2026-09-08"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/14/the-breakup-all-them-dogs-sex-dissent-we-want-to-believe",
+      "t": "briefly noted book reviews",
+      "d": "2026-09-08"
+    },
+    {
+      "u": "https://eurogamer.net/civilization-7-paid-expansion-earthrise-atomic-age-free-update",
+      "t": "two years after its rocky launch civilization 7s first paid expansion earthrise is on its way but first comes the atomic age",
+      "d": "2026-09-08"
+    },
+    {
+      "u": "https://rockpapershotgun.com/blood-of-dawnwalkers-troubled-power-fantasy-has-me-yearning-for-a-more-desperate-systemic-vampire-survival-sim",
+      "t": "blood of dawnwalkers troubled power fantasy has me yearning for a more desperate systemic vampire survival sim in which every night is a gamble",
+      "d": "2026-09-09"
+    },
+    {
+      "u": "https://scotusblog.com/2026/09/states-civic-groups-urge-supreme-court-to-leave-order-in-place-prohibiting-trump-administration-",
+      "t": "states civic groups urge supreme court to leave order in place prohibiting trump administration from implementing parts of mail in ballot rule",
+      "d": "2026-09-09"
+    },
+    {
+      "u": "https://techcrunch.com/2026/09/09/apples-new-ceo-is-reviving-a-steve-jobs-strategy-from-25-years-ago",
+      "t": "apples new ceo is reviving a steve jobs strategy from 25 years ago",
+      "d": "2026-09-09"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/some-legacy-sequels-we-hope-are-never-made",
+      "t": "some legacy sequels we hope are never made",
+      "d": "2026-09-10"
+    },
+    {
+      "u": "https://rockpapershotgun.com/miami-dade-police-outraged-by-proposals-to-turn-parts-of-miami-into-gta-6-saying-that-rockstars-game-embodies-what-they-work-every-single-day-to-prevent",
+      "t": "miami dade police outraged by proposals to turn parts of miami into gta 6 saying that rockstars game embodies what they work every single day to prevent",
+      "d": "2026-09-10"
+    },
+    {
+      "u": "https://wired.com/story/a-new-dollar400-million-startup-wants-to-fix-the-ai-memory-bottleneck",
+      "t": "a stealth startup thinks it just hacked the memory shortage",
+      "d": "2026-09-10"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/some-realism-about-constitutional-remedies",
+      "t": "some realism about constitutional remedies harvard law review",
+      "d": "2026-09-10"
+    },
+    {
+      "u": "https://nautil.us/what-bird-feeding-has-to-do-with-happiness-1284926",
+      "t": "what bird feeding has to do with happiness nautilus",
+      "d": "2026-09-11"
+    },
+    {
+      "u": "https://polygon.com/new-tv-shows-streaming-this-weekend-netflix-september-11-13",
+      "t": "8 new tv shows to watch this weekend on netflix hbo max and apple tv september 11 13",
+      "d": "2026-09-11"
+    },
+    {
+      "u": "https://wired.com/story/ulta-coupon",
+      "t": "top ulta beauty promo codes 50 off",
+      "d": "2026-09-11"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/11/reflections-on-the-25th-anniversary-of-9-11",
+      "t": "reflections on the 25th anniversary of 9 11",
+      "d": "2026-09-11"
+    },
+    {
+      "u": "https://eurogamer.net/what-weve-been-playing-well-this-is-embarrassing-were-wearing-the-same-outfit",
+      "t": "what weve been playing well this is embarrassing were wearing the same outfit",
+      "d": "2026-09-12"
+    },
+    {
+      "u": "https://newyorker.com/news/the-lede/the-warning-benjamin-netanyahu-ignored",
+      "t": "the warning benjamin netanyahu ignored",
+      "d": "2026-09-12"
+    },
+    {
+      "u": "https://jurist.org/news/2026/09/recruitment-of-foreign-nationals-in-russia-ukraine-war-amounts-to-human-trafficking-amnesty-international-says",
+      "t": "recruitment of foreign nationals in russia ukraine war amounts to human trafficking amnesty international says",
+      "d": "2026-09-12"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/09/second-amendment-roundup-atfs-firearm-and-frame-or-receiver-rules-invalid",
+      "t": "second amendment roundup atfs firearm and frame or receiver rules invalid",
+      "d": "2026-09-13"
+    },
+    {
+      "u": "https://techcrunch.com/2026/09/11/y-combinators-garry-tan-wants-u-s-open-weight-ai-labs-to-distill-frontier-models-too",
+      "t": "y combinators garry tan wants us open weight ai labs to distill frontier models too",
+      "d": "2026-09-13"
+    },
+    {
+      "u": "https://nautil.us/nighttime-light-may-change-the-shape-of-your-heart-1284967",
+      "t": "nighttime light may change the shape of your heart nautilus",
+      "d": "2026-09-13"
+    },
+    {
+      "u": "https://pcgamer.com/gaming-industry/fallout-dev-tim-cain-says-the-games-industrys-volatility-is-always-gonna-be-around-whats-happening-now-isnt-novel-it-isnt-new",
+      "t": "fallout dev tim cain says the games industrys volatility is always gonna be around whats happening now isnt novel it isnt new",
+      "d": "2026-09-13"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/21/dey-etna-are-they-dead-yet-unbelonging",
+      "t": "briefly noted book reviews",
+      "d": "2026-09-14"
+    },
+    {
+      "u": "https://pcgamer.com/games/rpg/upcoming-vampire-rpg-nighthawks-has-been-removed-from-steam-search-and-delisted-in-certain-countries-as-valve-classifies-it-adults-only-its-very-bad-news-for-us",
+      "t": "upcoming vampire rpg nighthawks has been removed from steam search and delisted in certain countries as valve classifies it adults only its very bad news for us",
+      "d": "2026-09-14"
+    },
+    {
+      "u": "https://jurist.org/news/2026/09/un-secretary-general-calls-on-world-leaders-to-invest-in-peace-as-global-conflicts-reach-post-wwii-high",
+      "t": "un secretary general calls on world leaders to invest in peace as global conflicts reach post wwii high",
+      "d": "2026-09-14"
+    },
+    {
+      "u": "https://techcrunch.com/2026/09/13/the-9-buzziest-startups-from-y-combinators-latest-demo-day-according-to-vcs",
+      "t": "the 9 buzziest startups from y combinators latest demo day according to vcs",
+      "d": "2026-09-14"
+    },
+    {
+      "u": "https://nautil.us/why-elon-musks-self-growing-moon-cities-are-tragically-flawed-1285049",
+      "t": "why elon musks self growing moon cities are tragically flawed nautilus",
+      "d": "2026-09-15"
+    },
+    {
+      "u": "https://bbc.com/news/articles/ck790xg41ygro",
+      "t": "us confirms for first time it has deployed space weapons",
+      "d": "2026-09-15"
+    },
+    {
+      "u": "https://eurogamer.net/valve-steam-frame-vr-demand-expand-market",
+      "t": "its absolutely our goal to expand the market valves new steam frame vr headset has a nifty idea for broader appeal",
+      "d": "2026-09-15"
+    },
+    {
+      "u": "https://jurist.org/news/2026/09/presence-of-forever-chemicals-in-the-environment-threatens-human-rights-un-expert-says",
+      "t": "presence of forever chemicals in the environment threatens human rights un expert says",
+      "d": "2026-09-15"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/16/defamation-via-songs-and-ai-generated-video-u-tenn-coachs-claim-can-go-forward",
+      "t": "defamation via songs and ai generated video u tenn coachs claim can go forward",
+      "d": "2026-09-16"
+    },
+    {
+      "u": "https://theverge.com/tech/996310/google-home-mcp-integration-agentic-ai-smart-home-price-release-date",
+      "t": "google will now let any ai agent run your smart home",
+      "d": "2026-09-16"
+    },
+    {
+      "u": "https://eurogamer.net/untangling-my-response-to-how-ocarina-of-time-remake-looks",
+      "t": "im trying to untangle my response to how the ocarina of time remake looks",
+      "d": "2026-09-16"
+    },
+    {
+      "u": "https://nautil.us/what-grok-and-claude-have-to-say-about-the-ai-apocalypse-1285077",
+      "t": "what grok and claude have to say about the ai apocalypse nautilus",
+      "d": "2026-09-16"
+    },
+    {
+      "u": "https://longreads.com/2026/09/03/longreads-questionnaire-jon-ronson",
+      "t": "the longreads questionnaire featuring jon ronson",
+      "d": "2026-09-17"
+    },
+    {
+      "u": "https://wired.com/story/are-rogue-ai-agents-really-just-a-cybersecurity-problem",
+      "t": "the ai slowdown debate crashed salesforces party",
+      "d": "2026-09-17"
+    },
+    {
+      "u": "https://jurist.org/news/2026/09/thailand-and-cambodia-begin-un-backed-conciliation-process-over-conflicting-maritime-boundary-claims",
+      "t": "thailand and cambodia begin un backed conciliation process over conflicting maritime boundary claims",
+      "d": "2026-09-17"
+    },
+    {
+      "u": "https://rockpapershotgun.com/you-can-never-see-outside-of-yourself-the-house-before-is-a-body-horror-game-in-which-you-are-a-house-tunnelling-through-its-own-soul",
+      "t": "you can never see outside of yourself the house before is a body horror game in which you are a house tunnelling through its own soul",
+      "d": "2026-09-17"
+    },
+    {
+      "u": "https://wired.com/story/zoro-promo-code",
+      "t": "top zoro promo codes for september 2026",
+      "d": "2026-09-18"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/17/not-using-a-smartphone-burdens-others",
+      "t": "not using a smartphone burdens others",
+      "d": "2026-09-18"
+    },
+    {
+      "u": "https://newyorker.com/news/the-lede/mail-in-voting-survives",
+      "t": "mail in voting survives",
+      "d": "2026-09-18"
+    },
+    {
+      "u": "https://pcgamer.com/games/grand-theft-auto/the-pc-platform-is-becoming-more-and-more-important-take-two-chief-says-as-we-continue-to-wonder-when-were-going-to-get-gta-6",
+      "t": "the pc platform is becoming more and more important take two chief says as we continue to wonder when were going to get gta 6",
+      "d": "2026-09-18"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/arrangements-i-would-accept",
+      "t": "arrangements i would accept",
+      "d": "2026-09-19"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/16/use-of-flock-cameras-is-not-a-fourth-amendment-search-district-court-rules",
+      "t": "use of flock cameras is not a fourth amendment search district court rules",
+      "d": "2026-09-19"
+    },
+    {
+      "u": "https://wired.com/story/nobel-prize-protein-design-now-using-ai-to-create-molecules-beyond-nature",
+      "t": "he won the nobel prize for protein design now he uses ai to create molecules not found in nature",
+      "d": "2026-09-19"
+    },
+    {
+      "u": "https://eurogamer.net/rockstar-employment-tribunal-fired-gta-6-employees-iwgb",
+      "t": "today we are fighting fear final hearing in rockstar games vs fired gta 6 developers employment tribunal begins",
+      "d": "2026-09-19"
+    },
+    {
+      "u": "https://nautil.us/is-this-massive-new-study-on-the-benefits-of-whole-grains-part-of-the-war-on-protein-rfk-jr-is-ending-1285119",
+      "t": "is this massive new study on the benefits of whole grains part of the war on protein rfk jr is ending nautilus",
+      "d": "2026-09-20"
+    },
+    {
+      "u": "https://eurogamer.net/why-blizzard-dating-games-far-away-starcraft-diablo-5",
+      "t": "blizzard explains why its revealing starcraft and diablo 5 release dates so far away we want to convey confidence in some of our biggest bets",
+      "d": "2026-09-20"
+    },
+    {
+      "u": "https://chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons",
+      "t": "ai and the destruction of the creative commons",
+      "d": "2026-09-20"
+    },
+    {
+      "u": "https://jurist.org/news/2026/09/un-experts-belarus-weaponized-criminal-justice-system-against-government-dissent",
+      "t": "un experts belarus weaponized criminal justice system against government dissent",
+      "d": "2026-09-20"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/16/the-anti-nazi-law",
+      "t": "the anti nazi law",
+      "d": "2026-09-21"
+    },
+    {
+      "u": "https://eurogamer.net/runescape-generative-ai-clone-taken-down",
+      "t": "what in the vibe coded s is this runescape players revolt as gen ai copycat game appears and eventually attracts the eye of jagex",
+      "d": "2026-09-21"
+    },
+    {
+      "u": "https://newyorker.com/books/what-were-reading/the-new-yorkers-coverage-of-the-2026-national-book-award-fiction-nominees",
+      "t": "the new yorkers coverage of the 2026 national book award fiction nominees",
+      "d": "2026-09-21"
+    },
+    {
+      "u": "https://wired.com/story/adopt-this-data-center-plushie-and-hear-its-piercing-scream",
+      "t": "adopt this data center plushie and hear its piercing scream",
+      "d": "2026-09-21"
+    },
+    {
+      "u": "https://eurogamer.net/blood-of-dawnwalker-budget-revealed",
+      "t": "the blood of dawnwalker cost less than expected to make but former netease investor defends its status as a top tier production",
+      "d": "2026-09-22"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/18/new-article-landor-v-louisiana-department-of-corrections-bringing-clarity-to-the-necessary-and-proper-clause",
+      "t": "new article landor v louisiana department of corrections bringing clarity to the necessary and proper clause",
+      "d": "2026-09-22"
+    },
+    {
+      "u": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+      "t": "introducing gpt 6 sol and luna",
+      "d": "2026-09-22"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/28/why-i-free-solo-el-capitan",
+      "t": "why i free solo el capitan",
+      "d": "2026-09-22"
+    },
+    {
+      "u": "https://rockpapershotgun.com/wardogs-presents-a-different-kind-of-fps-power-fantasy-making-fat-stacks-as-a-pacifist-rideshare-driver",
+      "t": "wardogs presents a different kind of fps power fantasy making fat stacks as a pacifist rideshare driver",
+      "d": "2026-09-23"
+    },
+    {
+      "u": "https://newyorker.com/news/fault-lines/how-the-absence-of-shame-weakens-democracy",
+      "t": "how the absence of shame weakens democracy",
+      "d": "2026-09-23"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/exploring-the-limits-of-qualified-immunity-under-harlows-discretionary-function-test",
+      "t": "exploring the limits of qualified immunity under harlows discretionary function test harvard law review",
+      "d": "2026-09-23"
+    },
+    {
+      "u": "https://advocacy.consumerreports.org/press_release/seattle-city-council-votes-to-ban-surveillance-pricing-in-sale-of-groceries",
+      "t": "seattle city council votes to ban surveillance pricing in sale of groceries",
+      "d": "2026-09-23"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/28/learning-to-yearn-with-georgia-oakley",
+      "t": "learning to yearn with georgia oakley",
+      "d": "2026-09-24"
+    },
+    {
+      "u": "https://rockpapershotgun.com/blizzard-say-battlenet-isnt-looking-to-fight-steam-and-epic-for-supermassive-storefront-supremacy-despite-recently-nabbing-the-witcher-3-and-cyberpunk-2077",
+      "t": "blizzard say battle net isnt looking to fight steam and epic for supermassive storefront supremacy despite recently nabbing the witcher 3 and cyberpunk 2077",
+      "d": "2026-09-24"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/19/when-youre-in-a-college-electrical-circuits-lab-better-follow-the-teachers-instructions",
+      "t": "when youre in a college electrical circuits lab better follow the teachers instructions",
+      "d": "2026-09-24"
+    },
+    {
+      "u": "https://wired.com/story/bentley-wants-its-torcal-suv-to-break-the-curse-of-the-luxury-ev",
+      "t": "bentley wants its torcal suv to break the curse of the luxury ev",
+      "d": "2026-09-24"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/civil-rights-deserts-appendix",
+      "t": "appendix to civil rights deserts harvard law review",
+      "d": "2026-09-25"
+    },
+    {
+      "u": "https://eurogamer.net/hideo-kojima-physint-playstation-release-decima-engine",
+      "t": "hideo kojima doesnt know if physint will be released on ps5 and he hasnt decided if its going to use sonys decima game engine",
+      "d": "2026-09-25"
+    },
+    {
+      "u": "https://nautil.us/behold-crawzilla-the-not-quite-biggest-crayfish-ever-caught-1285273",
+      "t": "behold crawzilla the not quite biggest crayfish ever caught nautilus",
+      "d": "2026-09-25"
+    },
+    {
+      "u": "https://wired.com/story/openai-agent-hacked-australias-health-service-their-government-found-out-months-later",
+      "t": "an openai agent hacked australias health service their government found out months later",
+      "d": "2026-09-25"
+    },
+    {
+      "u": "https://longreads.com/2026/09/16/the-violent-feud-that-shocked-the-horse-world",
+      "t": "the violent feud that shocked the horse world",
+      "d": "2026-09-26"
+    },
+    {
+      "u": "https://rockpapershotgun.com/ahead-of-gta-6-rockstar-warn-modders-against-against-making-unofficial-main-story-expansions-unauthorised-ports-and-mods-that-combine-gta-maps",
+      "t": "ahead of gta 6 rockstar warn modders against making unofficial main story expansions unauthorised ports and mods that combine gta maps",
+      "d": "2026-09-26"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/24/tro-issued-ordering-reinstatement-of-cnn-ms-now-and-politico-white-house-access",
+      "t": "tro issued ordering reinstatement of cnn ms now and politico white house access",
+      "d": "2026-09-26"
+    },
+    {
+      "u": "https://ollaya.dev",
+      "t": "ollaya run decision models locally",
+      "d": "2026-09-26"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/09/28/the-return-of-salt",
+      "t": "the return of salt",
+      "d": "2026-09-27"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/26/may-president-trump-exclude-cnn-from-air-force-one-very-likely-yes",
+      "t": "may president trump exclude cnn from air force one very likely yes",
+      "d": "2026-09-27"
+    },
+    {
+      "u": "https://rockpapershotgun.com/the-sunday-papers-829",
+      "t": "the sunday papers",
+      "d": "2026-09-27"
+    },
+    {
+      "u": "https://wired.com/story/reebok-discount-code",
+      "t": "top reebok discount codes 15 off september 2026",
+      "d": "2026-09-27"
+    },
+    {
+      "u": "https://scotusblog.com/2026/09/for-the-third-time-supreme-court-declines-to-allow-missouri-to-use-congressional-map-expected-to",
+      "t": "for the third time supreme court declines to allow missouri to use congressional map expected to aid republicans",
+      "d": "2026-09-28"
+    },
+    {
+      "u": "https://newyorker.com/culture/photo-booth/the-teen-portraits-that-captivated-sofia-coppola",
+      "t": "the teen portraits that captivated sofia coppola",
+      "d": "2026-09-28"
+    },
+    {
+      "u": "https://eurogamer.net/new-gta-5-leak-rockstar-liberty-city-dlc-early-gta-6",
+      "t": "new 200gb gta 5 leak suggests rockstar scrapped a massive liberty city dlc alongside the agent trevor expansion and reportedly includes very early gta 6 work",
+      "d": "2026-09-28"
+    },
+    {
+      "u": "https://wired.com/story/ovary-activity-after-menopause",
+      "t": "the ovary is surprisingly active after menopause scientists are trying to figure out why",
+      "d": "2026-09-28"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/09/25/anthropics-supply-chain-risk-designation-stemmed-from-its-refusing-to-agree-to-contract-terms-not-its-speech",
+      "t": "anthropics supply chain risk designation stemmed from its refusing to agree to contract terms not its speech",
+      "d": "2026-09-29"
+    },
+    {
+      "u": "https://rockpapershotgun.com/prebuilt-steam-machine-faceplate-screens-are-here-delivering-decent-surprisingly-cheaper-alternatives-to-valve-approved-diy-builds",
+      "t": "prebuilt steam machine faceplate screens are here delivering decent surprisingly cheaper alternatives to valve approved diy builds",
+      "d": "2026-09-29"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/10/05/the-president-vs-the-press",
+      "t": "the president vs the press",
+      "d": "2026-09-29"
+    },
+    {
+      "u": "https://wired.com/story/shark-air-purifier-deal-october-2026",
+      "t": "i test air purifiers and these are the deals id shop before prime day",
+      "d": "2026-09-29"
+    },
+    {
+      "u": "https://pcgamer.com/games/call-of-duty/modern-warfare-4s-newest-map-is-actually-older-than-the-gen-z-and-alpha-teens-who-will-play-it",
+      "t": "modern warfare 4s newest map is actually older than the gen z alpha teens who will play it",
+      "d": "2026-10-29"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/10/29/the-law-and-democrats-allegedly-recruiting-second-dan-sullivan-to-run-in-alaska-senate-race",
+      "t": "the law and democrats allegedly recruiting second dan sullivan to run in alaska senate race",
+      "d": "2026-10-29"
+    },
+    {
+      "u": "https://wired.com/story/pura-promo-code",
+      "t": "pura promo codes 20 off for 2026",
+      "d": "2026-10-29"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/race-to-the-bottom-great-moments-in-the-history-of-leaders-talking-about-asses",
+      "t": "race to the bottom great moments in the history of leaders talking about asses",
+      "d": "2026-10-29"
+    },
+    {
+      "u": "https://wired.com/story/mistral-says-le-chonk-surpasses-chinese-models-cybersecurity",
+      "t": "mistral says its ai model le chonk has leapfrogged china in the open weight race",
+      "d": "2026-10-30"
+    },
+    {
+      "u": "https://eurogamer.net/tenebris-somnia-horror-game-fmv-live-action-faith",
+      "t": "8 bit horror tenebris somnia mixes weird live action horror with a retro 2d adventure to impressive and unsettling effect",
+      "d": "2026-10-30"
+    },
+    {
+      "u": "https://newyorker.com/culture/the-front-row/queen-at-sea-confronts-old-age-with-bitter-empathy",
+      "t": "queen at sea confronts old age with bitter empathy",
+      "d": "2026-10-30"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/10/27/hasan-piker-sues-scott-jennings",
+      "t": "hasan piker sues scott jennings",
+      "d": "2026-10-30"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/11/09/the-party-girls-at-the-heart-of-club-kid",
+      "t": "the party girls at the heart of club kid",
+      "d": "2026-10-31"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/10/30/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-83",
+      "t": "short circuit an inexhaustive weekly compendium of rulings from the federal courts of appeal",
+      "d": "2026-10-31"
+    },
+    {
+      "u": "https://wired.com/story/nzxt-discount-code",
+      "t": "top nzxt discount codes for 2026",
+      "d": "2026-10-31"
+    },
+    {
+      "u": "https://polygon.com/gta-6-side-activities",
+      "t": "6 essential activities gta needs to let players experience in vice city",
+      "d": "2026-10-31"
+    },
+    {
+      "u": "https://rockpapershotgun.com/atmosfar-is-a-giddy-aerial-exploration-game-after-the-heart-of-no-mans-sky-but-im-already-trying-to-escape-it",
+      "t": "atmosfar is a giddy aerial exploration game after the heart of no mans sky but im already trying to escape it",
+      "d": "2026-11-01"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/01/techcrunch-mobility-a-new-bigger-av-boom-is-here",
+      "t": "techcrunch mobility a new bigger av boom is here",
+      "d": "2026-11-01"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/10/30/new-brennan-center-report-on-curbing-executive-power",
+      "t": "new brennan center report on curbing executive power",
+      "d": "2026-11-01"
+    },
+    {
+      "u": "https://newyorker.com/news/the-lede/brazils-president-faces-down-the-online-right",
+      "t": "brazils president faces down the online right",
+      "d": "2026-11-01"
+    },
+    {
+      "u": "https://nautil.us/ketamines-role-in-alleged-cornell-rape-highlights-flood-of-psychoactive-drugs-on-campus-1286212",
+      "t": "ketamines role in alleged cornell rape highlights flood of psychoactive drugs on campus nautilus",
+      "d": "2026-11-02"
+    },
+    {
+      "u": "https://scotusblog.com/2026/10/court-declines-to-restore-biden-era-regulation-allowing-some-deportation-proceedings-to-be-suspe",
+      "t": "court declines to restore biden era regulation allowing some deportation proceedings to be suspended",
+      "d": "2026-11-02"
+    },
+    {
+      "u": "https://wired.com/story/what-democrats-can-learn-new-york-data-center-moratorium",
+      "t": "what democrats can learn from new yorks data center moratorium",
+      "d": "2026-11-02"
+    },
+    {
+      "u": "https://rockpapershotgun.com/mass-effect-5-was-named-universe-partly-because-it-let-players-generate-alternate-timelines-based-on-their-choices-in-previous-entries-technical-director-says",
+      "t": "mass effect 5 was named universe partly because it let players generate alternate timelines based on their choices in previous entries technical director says",
+      "d": "2026-11-02"
+    },
+    {
+      "u": "https://pcgamer.com/games/mmo/dune-awakening-is-getting-a-free-dlc-that-adds-a-whole-new-map-and-swaps-out-sand-for-snow",
+      "t": "dune awakening is getting a free dlc that adds a whole new map and swaps out sand for snow",
+      "d": "2026-11-03"
+    },
+    {
+      "u": "https://wired.com/story/when-you-should-and-shouldnt-use-ai-to-search-the-web",
+      "t": "when you should and shouldnt use ai to search the web",
+      "d": "2026-11-03"
+    },
+    {
+      "u": "https://longreads.com/2026/11/02/elderly-seniors-screens-feeds",
+      "t": "no ipad till after dinner mom",
+      "d": "2026-11-03"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/10/29/even-trumpy-judges-and-woke-judges-might-know-more-law-than-you-do",
+      "t": "even trumpy judges and woke judges might know more law than you do",
+      "d": "2026-11-03"
+    },
+    {
+      "u": "https://eurogamer.net/ai-fan-wikis-errors-complicating-games-culture",
+      "t": "these tools have made it very easy for bad actors to flood things ai video game wikis riddled with errors are taking over and pushing real fans to the side",
+      "d": "2026-11-04"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/03/rivian-spinout-also-owns-up-to-mistakes-in-delayed-e-bike-launch",
+      "t": "rivian spinout also was working on an e moto project in kenya until it walked away",
+      "d": "2026-11-04"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/02/will-alito-or-thomas-retire-if-democrats-win-the-senate",
+      "t": "will alito or thomas retire if democrats win the senate",
+      "d": "2026-11-04"
+    },
+    {
+      "u": "https://nautil.us/could-one-brain-region-be-tied-to-feeling-sick-all-over-1286308",
+      "t": "could one brain region be tied to feeling sick all over nautilus",
+      "d": "2026-11-04"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/11/09/corruption-on-the-ballot",
+      "t": "corruption on the ballot",
+      "d": "2026-11-05"
+    },
+    {
+      "u": "https://eurogamer.net/dragons-dogma-2-dungeon-meshi-collaboration-out-now",
+      "t": "dragons dogma 2 gets a timed collaboration with beloved anime and manga series delicious in dungeon and its out right now on pc playstation and xbox but switch players will have to wait",
+      "d": "2026-11-05"
+    },
+    {
+      "u": "https://wired.com/story/wired-world-fair-2026-blade-runner-2099",
+      "t": "blade runner 2099 shows the silver linings of a replicant takeover",
+      "d": "2026-11-05"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/04/dont-expect-a-lame-duck-supreme-court-vacancy-but-there-are-other-nominations-to-consider",
+      "t": "dont expect a lame duck supreme court vacancy but there are other nominations to consider",
+      "d": "2026-11-05"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/introduction-to-keep-government-generally-within-the-bounds-of-law",
+      "t": "introduction to keep government generally within the bounds of law harvard law review",
+      "d": "2026-11-06"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/11/16/the-heart-theatre-review-broadway-i-became-we",
+      "t": "in the heart and i became we the rise of the hive mind musical",
+      "d": "2026-11-06"
+    },
+    {
+      "u": "https://wired.com/story/altra-promo-code",
+      "t": "top altra running promo codes and deals november 2026",
+      "d": "2026-11-06"
+    },
+    {
+      "u": "https://polygon.com/zelda-ocarina-of-time-happy-mask-shop-spooky-skull-bunny-hood",
+      "t": "all happy mask shop buyer locations in zelda ocarina of time",
+      "d": "2026-11-06"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/11/16/paper-tiger-movie-review",
+      "t": "paper tiger views family as deadweight",
+      "d": "2026-11-07"
+    },
+    {
+      "u": "https://pcgamer.com/gaming-industry/richard-garriott-on-the-state-of-the-games-industry-the-bells-and-whistles-are-no-longer-whats-important",
+      "t": "richard garriott on the state of the games industry the bells and whistles are no longer whats important",
+      "d": "2026-11-07"
+    },
+    {
+      "u": "https://wired.com/story/early-black-friday-tv-deals-11-5-26",
+      "t": "the best early black friday tv deals",
+      "d": "2026-11-07"
+    },
+    {
+      "u": "https://harvardlawreview.org/print/vol-139/aggregation-and-the-universal-injunction",
+      "t": "aggregation and the universal injunction harvard law review",
+      "d": "2026-11-07"
+    },
+    {
+      "u": "https://newyorker.com/books/what-were-reading/three-novels-that-stuck-with-chad-harbach",
+      "t": "three novels that stuck with chad harbach",
+      "d": "2026-11-08"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/04/fifth-circuit-on-pseudonymity-of-libel-defendant-who-claims-she-was-sexually-assaulted",
+      "t": "fifth circuit on pseudonymity of libel defendant who claims she was sexually assaulted",
+      "d": "2026-11-08"
+    },
+    {
+      "u": "https://eurogamer.net/what-weve-been-playing-vice-city-zelda-world-of-warcraft-forever",
+      "t": "what weve been playing sniffing out the warehouses on prawn island",
+      "d": "2026-11-08"
+    },
+    {
+      "u": "https://wired.com/story/wired-world-fair-2026-evan-ratliff-and-husk",
+      "t": "he trolls ai labs for a living now they all want to work with him",
+      "d": "2026-11-08"
+    },
+    {
+      "u": "https://wired.com/story/wired-world-fair-2026-ben-collins-the-onion",
+      "t": "area man feels joy online for first time in years",
+      "d": "2026-11-09"
+    },
+    {
+      "u": "https://rockpapershotgun.com/the-elder-scrolls-6-sentinel-teaser-all-but-confirms-hammerfell-setting-and-means-we-can-finally-stop-using-that-eight-year-old-header-image-with-the-hills",
+      "t": "the elder scrolls 6 sentinel teaser all but confirms hammerfell setting and means we can finally stop using that eight year old header image with the hills",
+      "d": "2026-11-09"
+    },
+    {
+      "u": "https://longreads.com/2026/10/27/anderson-speedway-indianas-data-centers",
+      "t": "go fast turn left the anderson speedway indianas data centers",
+      "d": "2026-11-09"
+    },
+    {
+      "u": "https://polygon.com/zelda-ocarina-of-time-remake-oot-golden-scale-how-to-get-fishing-pond",
+      "t": "how to get the golden scale in zelda ocarina of time",
+      "d": "2026-11-10"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/trump-administration-asks-supreme-court-to-intervene-in-california-ballots-dispute",
+      "t": "supreme court declines trump administrations request to intervene in california ballot dispute",
+      "d": "2026-11-10"
+    },
+    {
+      "u": "https://wired.com/story/jensen-huangs-troubles-leaves-the-ai-industry-reeling",
+      "t": "jensen huangs troubles leave the ai industry reeling",
+      "d": "2026-11-10"
+    },
+    {
+      "u": "https://newyorker.com/books/this-week-in-fiction/yasushi-inoue-11-16-26",
+      "t": "j martin holman on childhood in translation",
+      "d": "2026-11-10"
+    },
+    {
+      "u": "https://nautil.us/do-we-think-in-pictures-words-or-code-1286476",
+      "t": "do we think in pictures words or code nautilus",
+      "d": "2026-11-11"
+    },
+    {
+      "u": "https://polygon.com/the-odyssey-christopher-nolan-home-release-date",
+      "t": "christopher nolans the odyssey officially sets home release date",
+      "d": "2026-11-11"
+    },
+    {
+      "u": "https://arstechnica.com/tech-policy/2026/10/meta-whines-new-mexico-is-impossible-to-please-after-historic-25-billion-fine",
+      "t": "meta shocked by 25b fine after n m refused to join multistate settlement",
+      "d": "2026-11-11"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/trump-administration-brings-white-house-ballroom-battle-back-to-supreme-court",
+      "t": "trump administration brings white house ballroom battle back to supreme court",
+      "d": "2026-11-11"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/08/impeach-pete-hegseth",
+      "t": "impeach pete hegseth",
+      "d": "2026-11-12"
+    },
+    {
+      "u": "https://pcgamer.com/hardware/handheld-gaming-pcs/microsofts-own-upscaler-and-alternative-to-fsr-just-landed-on-xbox-ally-x-handhelds-actually-uses-an-npu-for-something-useful",
+      "t": "microsofts own upscaler and alternative to fsr just landed on xbox ally x handhelds actually uses an npu for something useful",
+      "d": "2026-11-12"
+    },
+    {
+      "u": "https://nautil.us/the-what-and-when-of-longevity-dieting-1286564",
+      "t": "the what and when of longevity dieting nautilus",
+      "d": "2026-11-12"
+    },
+    {
+      "u": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase",
+      "t": "ai usage generates a fragile codebase",
+      "d": "2026-11-12"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/justices-see-immigration-contract-dispute-as-raising-the-possibility-of-major-limits-on-administ",
+      "t": "justices see immigration contract dispute as raising the possibility of major limits on administrative power",
+      "d": "2026-11-13"
+    },
+    {
+      "u": "https://eurogamer.net/world-of-warcraft-forever-launch-smooth",
+      "t": "never take a day off for launch they said world of warcraft forever is off to a great start with blizzards smoothest launch in memory",
+      "d": "2026-11-13"
+    },
+    {
+      "u": "https://wired.com/story/the-polar-vortex-is-about-to-make-weather-weird-from-the-uk-to-the-us",
+      "t": "the polar vortex is about to make weather weird from the uk to the us",
+      "d": "2026-11-13"
+    },
+    {
+      "u": "https://newyorker.com/books/what-were-reading/intimate-books-about-self-analysis-and-spirituality",
+      "t": "intimate books about self analysis and spirituality",
+      "d": "2026-11-13"
+    },
+    {
+      "u": "https://pcgamer.com/games/action/indiana-jones-and-the-great-circle-once-had-a-grand-theft-auto-inspired-wanted-system-because-machinegames-was-afraid-players-would-kill-all-the-nazis-with-just-guns",
+      "t": "indiana jones and the great circle once had a grand theft auto inspired wanted system because machinegames was afraid players would kill all the nazis with just guns",
+      "d": "2026-11-14"
+    },
+    {
+      "u": "https://wired.com/story/adidas-promo-code",
+      "t": "top adidas promo codes 25 off in november 2026",
+      "d": "2026-11-14"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/my-coffee-with-billy-evans",
+      "t": "my coffee with billy evans",
+      "d": "2026-11-14"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/11/why-not-seek-the-win-win",
+      "t": "why not seek the win win",
+      "d": "2026-11-14"
+    },
+    {
+      "u": "https://wired.com/story/canon-promo-code",
+      "t": "canon promo codes 30 off for november 2026",
+      "d": "2026-11-15"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/justices-consider-when-a-constitutional-rule-is-previously-unavailable-to-prisoner",
+      "t": "justices consider when a constitutional rule is previously unavailable to prisoner",
+      "d": "2026-11-15"
+    },
+    {
+      "u": "https://eurogamer.net/what-weve-been-playing-sass-all-over-town-link-ocarina",
+      "t": "whether he means to or not he serves sass all over town our regular feature where we ask what have you been playing this week",
+      "d": "2026-11-15"
+    },
+    {
+      "u": "https://newyorker.com/culture/the-lede/the-afterlife-of-dianas-revenge-dress",
+      "t": "the afterlife of dianas revenge dress",
+      "d": "2026-11-15"
+    },
+    {
+      "u": "https://wired.com/story/even-black-friday-2026-will-be-more-expensive-than-usual",
+      "t": "even black friday will be more expensive than usual",
+      "d": "2026-11-16"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/supreme-court-allows-trump-administration-to-continue-border-wall-construction",
+      "t": "supreme court allows trump administration to continue border wall construction",
+      "d": "2026-11-16"
+    },
+    {
+      "u": "https://pcgamer.com/games/grand-theft-auto/palworld-developer-pocketpair-gives-employees-time-off-for-a-5-day-business-trip-in-vice-city-when-gta-6-launches",
+      "t": "palworld developer pocketpair gives employees time off for a 5 day business trip in vice city when gta 6 launches",
+      "d": "2026-11-16"
+    },
+    {
+      "u": "https://newyorker.com/news/the-lede/is-jensen-huangs-affair-a-crisis-for-the-ai-boom",
+      "t": "is jensen huangs affair a crisis for the a i boom",
+      "d": "2026-11-16"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine",
+      "t": "sam altman on nvidia without jensen huang the industry will be fine",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/tribal-property-and-the-supreme-court",
+      "t": "tribal property and the supreme court",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://longreads.com/2026/11/05/the-parakeets-london-invasive-species",
+      "t": "the pollycrisis",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://rockpapershotgun.com/wolfenstein-3-and-new-id-software-game-confirmed-as-xbox-boss-somehow-unrelatedly-shouts-about-one-person-soon-wieldling-capabilities-that-once-required-entire-nations",
+      "t": "wolfenstein 3 and new id software game confirmed as xbox boss somehow unrelatedly shouts about one person soon wielding capabilities that once required entire nations",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://eurogamer.net/arc-raiders-ai-voice-acting-would-go-crazy",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://longreads.com/2026/10/30/wellness-bpc-157-pedtides-fda",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/court-to-consider-the-reach-of-article-iii-courts-in-immigration-contract-dispute",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://wired.com/story/we-have-to-take-over-far-right-extremists-want-to-seize-control-of-the-gop",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://newyorker.com/magazine/2026/11/16/john-cusack-goes-graphic",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://pcgamer.com/hardware/who-is-colette-kress-nvidias-new-interim-ceo",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/justices-dubious-of-fee-award-in-eminent-domain-dispute-about-interstate-pipeline",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://wired.com/story/jensen-huang-tanked-a-trillion-dollars-in-less-than-a-month",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://newyorker.com/humor/shouts-murmurs/dear-age-gap-expert",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://polygon.com/new-tv-shows-streaming-this-weekend-netflix-november-13-15",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/11/the-president-nominates-circuit-judges-not-senators",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/12/if-you-commit-a-crime-with-a-gun-you-might-not-want-to-use-a-purple-gun-with-a-blue-laser-sight",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://eurogamer.net/queens-domain-now-playing",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://newyorker.com/culture/the-new-yorker-documentary/after-the-war-they-turned-the-cameras-on-themselves-in-allies-in-exile",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://eurogamer.net/mass-effect-5-save-cost-200m-bioware-co-founder-trent-oster",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://newyorker.com/culture/photo-booth/living-in-normaltown-and-feeling-anything-but",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/10/school-districts-negligence-and-nuisance-claims-against-social-media-companies-rejected-by-california-court-of-appeal",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/13/short-circuit-an-inexhaustive-weekly-compendium-of-rulings-from-the-federal-courts-of-appeal-84",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://rockpapershotgun.com/its-a-brave-new-world-gta-6s-pc-port-will-release-sooner-than-you-think-to-avoid-losing-money-to-ai-rip-offs-says-former-rockstar-tech-director",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://newyorker.com/culture/infinite-scroll/the-writers-trying-to-make-news-on-youtube",
+      "t": "",
+      "d": "2026-11-17"
+    },
+    {
+      "u": "https://restofworld.org/2026/ibm-consulting-ends-us-visa-green-card-sponsorship",
+      "t": "the catch in ibms offer to relocate its u s based immigrant workers",
+      "d": "2026-11-25"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/23/florida-law-allowing-bar-liability-for-knowingly-serving-habitually-addicted-doesnt-apply-when-server-only-saw-one-drinking-session",
+      "t": "florida law allowing bar liability for knowingly serving habitually addicted doesnt apply when server only saw one drinking session",
+      "d": "2026-11-25"
+    },
+    {
+      "u": "https://pcgamer.com/gaming-industry/former-dragon-age-boss-questions-whether-bioware-should-have-become-a-one-project-studio-dropping-either-mass-effect-or-dragon-age-to-survive-ea",
+      "t": "former dragon age boss questions whether bioware should have become a one project studio dropping either mass effect or dragon age to survive ea",
+      "d": "2026-11-25"
+    },
+    {
+      "u": "https://theconversation.com/oscar-wilde-had-a-surprising-rapport-with-colorado-miners-why-it-is-hard-to-imagine-that-happening-today-294318",
+      "t": "oscar wilde had a surprising rapport with colorado miners why it is hard to imagine that happening today",
+      "d": "2026-11-25"
+    },
+    {
+      "u": "https://restofworld.org/2026/ai-jobs-skills-gig-work",
+      "t": "ai isnt replacing your job its turning it into low paid gig work",
+      "d": "2026-11-26"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/22/the-quorum-clause-case",
+      "t": "the quorum clause case",
+      "d": "2026-11-26"
+    },
+    {
+      "u": "https://rockpapershotgun.com/vote-now-for-2026s-rps-100-reader-edition",
+      "t": "vote now for 2026s rps 100 reader edition",
+      "d": "2026-11-26"
+    },
+    {
+      "u": "https://daily.jstor.org/six-short-stories-that-play-with-time",
+      "t": "six short stories that play with time jstor daily",
+      "d": "2026-11-26"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd",
+      "t": "anthropics dario amodei calls accusations of surrendering human control to ai absurd",
+      "d": "2026-11-27"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/24/bob-woodward-interviews-justice-kagan-or-does-justice-kagan-interview-bob-woodward",
+      "t": "bob woodward interviews justice kagan or does justice kagan interview bob woodward",
+      "d": "2026-11-27"
+    },
+    {
+      "u": "https://eurogamer.net/tenebrae-lux-gta-6-now-playing",
+      "t": "i completed gta 6s indie game darling pastiche tenebrae lux and all i got was this lousy sense of accomplishment",
+      "d": "2026-11-27"
+    },
+    {
+      "u": "https://theconversation.com/trump-administration-may-fund-white-south-africans-to-document-hateful-rhetoric-and-violent-acts-296360",
+      "t": "trump administration may fund white south africans to document hateful rhetoric and violent acts",
+      "d": "2026-11-27"
+    },
+    {
+      "u": "https://restofworld.org/2026/chinese-ai-labs-hire-silicon-valley-engineers-openai-anthropic",
+      "t": "chinese ai firms want silicon valleys top minds poaching them wont be easy",
+      "d": "2026-11-28"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/23/n-y-lawyer-disciplined-for-antisemitic-and-threatening-language-physical-aggression-towards-jewish-artists-for-palestine-demonstrators",
+      "t": "n y lawyer disciplined for antisemitic and threatening language physical aggression towards jewish artists for palestine demonstrators",
+      "d": "2026-11-28"
+    },
+    {
+      "u": "https://rockpapershotgun.com/despite-being-617-million-in-debt-bankrupt-mindseye-devs-build-a-rocket-boy-are-splurging-on-legal-action-against-a-coordinated-campaign-of-negative-online-reviews",
+      "t": "despite being 61 7 million in debt bankrupt mindseye devs build a rocket boy are splurging on legal action against a coordinated campaign of negative online reviews",
+      "d": "2026-11-28"
+    },
+    {
+      "u": "https://theconversation.com/columbia-is-keeping-its-gates-closed-raising-the-question-of-what-universities-owe-their-neighborhoods-297102",
+      "t": "columbia is keeping its gates closed raising the question of what universities owe their neighborhoods",
+      "d": "2026-11-28"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space",
+      "t": "fcc approves spacex plan to put ai data centers in space",
+      "d": "2026-11-29"
+    },
+    {
+      "u": "https://scotusblog.com/2026/11/the-next-round-of-supreme-court-forecasts",
+      "t": "the next round of supreme court forecasts",
+      "d": "2026-11-29"
+    },
+    {
+      "u": "https://pcgamer.com/games/grand-theft-auto/gta-6-vault-how-to-open",
+      "t": "gta 6 vault how to open them during big bank jobs",
+      "d": "2026-11-29"
+    },
+    {
+      "u": "https://theconversation.com/how-the-construction-desecration-and-destruction-of-jerusalems-ancient-temples-shaped-judaism-and-hanukkah-297050",
+      "t": "how the construction desecration and destruction of jerusalems ancient temples shaped judaism and hanukkah",
+      "d": "2026-11-29"
+    },
+    {
+      "u": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "t": "anthropic denies that claude is trained to sabotage work",
+      "d": "2026-11-30"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/27/defamation-case-by-ex-husband-against-ex-wife-based-on-her-allegations-to-police-can-go-forward",
+      "t": "defamation case by ex husband against ex wife based on her allegations to police can go forward",
+      "d": "2026-11-30"
+    },
+    {
+      "u": "https://pcgamer.com/games/fps/john-romero-is-thrilled-by-what-id-software-is-currently-doing-with-doom-but-hed-like-to-see-quake-get-some-love-too-thats-a-really-good-ip-you-dont-want-to-throw-it-away",
+      "t": "john romero is thrilled by what id software is currently doing with doom but hed like to see quake get some love too thats a really good ip you dont want to throw it away",
+      "d": "2026-11-30"
+    },
+    {
+      "u": "https://psyche.co/turning-points/my-grandparents-music-drove-me-mad-now-it-carries-me-home",
+      "t": "my grandparents music drove me mad now it carries me home psyche turning points",
+      "d": "2026-11-30"
+    },
+    {
+      "u": "https://theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "t": "anthropic says its ai hasnt broken current encryption standards",
+      "d": "2026-12-01"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/30/25k-compensatory-damages-75k-punitives-for-mural-vandalism-by-patriot-front",
+      "t": "25k compensatory damages 75k punitives for mural vandalism by patriot front",
+      "d": "2026-12-01"
+    },
+    {
+      "u": "https://rockpapershotgun.com/its-hard-not-to-worry-even-as-gta-6-launches-on-console-amid-glowing-reviews-rockstar-devs-are-already-concerned-about-getting-laid-off",
+      "t": "its hard not to worry even as gta 6 launches on console amid glowing reviews rockstar devs are already concerned about getting laid off",
+      "d": "2026-12-01"
+    },
+    {
+      "u": "https://theconversation.com/bloody-brutal-and-growing-more-states-are-adopting-the-firing-squad-as-an-execution-method-294307",
+      "t": "bloody brutal and growing more states are adopting the firing squad as an execution method",
+      "d": "2026-12-01"
+    },
+    {
+      "u": "https://restofworld.org/2026/ai-companion-apps-africa-character-ai",
+      "t": "how foreign ai romance apps are reshaping youth intimacy in africa",
+      "d": "2026-12-02"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/24/journal-of-free-speech-law-an-unsettling-agreement-meta-jawboning-and-the-first-amendment-by-evelyn-douek",
+      "t": "journal of free speech law an unsettling agreement meta jawboning and the first amendment by evelyn douek",
+      "d": "2026-12-02"
+    },
+    {
+      "u": "https://pcgamer.com/games/mmo/do-you-think-3-4-hour-long-mmo-dungeons-should-make-a-comeback",
+      "t": "do you think 3 4 hour long mmo dungeons should make a comeback",
+      "d": "2026-12-02"
+    },
+    {
+      "u": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen",
+      "t": "making fashion for the soviet citizen jstor daily",
+      "d": "2026-12-02"
+    },
+    {
+      "u": "https://wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm",
+      "t": "los angeles faces an extreme amount of water from a massive storm",
+      "d": "2026-12-03"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/25/some-miscellaneous-scotus-scoops-from-woodwards-secret",
+      "t": "some miscellaneous scotus scoops from woodwards secret",
+      "d": "2026-12-03"
+    },
+    {
+      "u": "https://polygon.com/one-piece-netflix-reboot-anime-wit-studio",
+      "t": "netflixs one piece reboot officially confirms release date in new trailer",
+      "d": "2026-12-03"
+    },
+    {
+      "u": "https://daily.jstor.org/how-magic-lantern-ghosts-helped-measure-the-stars",
+      "t": "how magic lantern ghosts helped measure the stars jstor daily",
+      "d": "2026-12-03"
+    },
+    {
+      "u": "https://grilled.media/feed-a-bee",
+      "t": "bayers feed a bee campaign was used to fight bee protections",
+      "d": "2026-12-04"
+    },
+    {
+      "u": "https://lawfaremedia.org/article/rational-security--the--zero-out-of-ten--edition",
+      "t": "rational security the zero out of ten edition",
+      "d": "2026-12-04"
+    },
+    {
+      "u": "https://polygon.com/baldurs-gate-3-gortash-romance-mod",
+      "t": "bg3s former romance lead says larian fumbled gortash and a mod is fixing it",
+      "d": "2026-12-04"
+    },
+    {
+      "u": "https://daily.jstor.org/from-gandhi-to-gen-z-a-century-of-protest",
+      "t": "from gandhi to gen z a century of protest jstor daily",
+      "d": "2026-12-04"
+    },
+    {
+      "u": "https://restofworld.org/2026/satellite-internet-starlink-shutdown",
+      "t": "the myth of the shutdown proof satellite network",
+      "d": "2026-12-05"
+    },
+    {
+      "u": "https://reason.com/volokh/2026/11/30/excessive-fines-and-jouppi-v-alaska-a-response-to-paul-cassell",
+      "t": "excessive fines and jouppi v alaska a response to paul cassell",
+      "d": "2026-12-05"
+    },
+    {
+      "u": "https://polygon.com/dnd-dungeons-dragons-forgotten-realms-guide-to-the-dalelands-half-elf-orc",
+      "t": "two of d ds missing species return in a new forgotten realms book",
+      "d": "2026-12-05"
+    },
+    {
+      "u": "https://theconversation.com/how-to-save-the-congo-basins-tropical-forests-from-the-wildfire-fate-of-the-amazon-297532",
+      "t": "how to save the congo basins tropical forests from the wildfire fate of the amazon",
+      "d": "2026-12-05"
+    }
+  ],
+  "buffer": [
+    {
+      "id": "77247b249c",
+      "url": "https://www.scotusblog.com/2026/12/the-trump-administrations-troubling-erasure-of-due-process-in-third-country-removals/",
+      "title": "The Trump administration’s troubling erasure of due process in third-country removals",
+      "source": "SCOTUSblog",
+      "author": "César Cuauhtémoc García Hernández",
+      "category": "law",
+      "wordCount": 1489,
+      "minutes": 7,
+      "published": "2026-12-03T15:00:00.000Z",
+      "content": "<p>In the U.S. legal system, it is typically the role of the courts to interpret the Constitution’s text. But in a twist of immigration law, the Supreme Court has, at least at times, let Congress decide what due process means for some migrants. That unusual feature of immigration law is primed to return to the court next week when the justices hear argument over the legality of the Trump administration’s policy of removing migrants to countries to which they have no connection. The administration’s view – that Congress, working with the president, gets to decide “what due process requires” – turns a legal fight over the rights of migrants into a silent battle over the limits of the government’s power to take life, liberty, or property.</p><p>Last year, the Trump administration issued two policies that make it easier for immigration officials to send a migrant to a country to which they have no ties – so-called third countries. In March 2025, Kristi Noem, who at the time served as secretary of Homeland Security, <a href=\"https://immigrationlitigation.org/wp-content/uploads/2025/04/43-1-Exh-A-Guidance.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">announced</a> that the Department of Homeland Security could send migrants, without prior notice, to any country whose government assured the State Department that it would not persecute anyone sent there from the United States. In July, however, the Immigration and Customs Enforcement component of DHS <a href=\"https://immigrationlitigation.org/wp-content/uploads/2025/07/190-1-July-9-Guidance.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">announced</a> that it would send people to third countries even if the government did not promise that such persons would not be persecuted so long as U.S. officials give the migrant “at least 24 hours” to claim that this might occur. Under that policy, immigration officers were instructed to not ask migrants if they feared removal to a specific third country.</p><p>In <a href=\"https://www.scotusblog.com/cases/department-of-homeland-security-v-dvd-2/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Department of Homeland Security v. D.V.D.</em></a>, scheduled for oral argument on December 9, the court faces a legal challenge brought by four migrants who claim that they are likely to be persecuted if sent to a third country. This class-action lawsuit also involves other migrants who have been ordered removed and who DHS might send to a third country. All four of the primary challengers have been ordered removed from the United States, but immigration judges barred U.S. officials from sending three to the country of which they are citizens. D.V.D. has not been granted protection from deportation to his country of citizenship, Cuba. He continues living in the United States, where he has lived for more than a quarter-century, and where his U.S. citizen wife and two U.S. citizen children also live.</p><p>To defend DHS’s third-country removal policy, the Trump administration <a href=\"https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">urges</a> the court to adopt a narrow view of the <a href=\"https://www.law.cornell.edu/constitution/fifth_amendment\" target=\"_blank\" rel=\"noopener noreferrer\">5th Amendment</a>’s Due Process Clause. As an initial matter, the solicitor general, who represents DHS, suggests that the clause might not even apply to the migrants challenging the policy, no matter how long they have lived in the United States. But even if it does, the Trump administration asserts that migrants ordered removed are entitled only to whatever process Congress and the president give them. “The process due is whatever the political branches provide,” the solicitor general <a href=\"https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">argues</a>.</p><p>The Trump administration’s limited sense of the Due Process Clause’s scope resonates with early Cold War-era decisions giving the federal government immense power over the lives of migrants. Relying on a 1904 <a href=\"https://supreme.justia.com/cases/federal/us/194/279/\" target=\"_blank\" rel=\"noopener noreferrer\">decision</a> in which a British-born labor organizer unsuccessfully challenged a law authorizing his deportation because of accusations that he was an anarchist, the government argues that “‘the deportation of an alien who is found to be here in violation of law is not a deprivation of liberty without due process of law.’”</p><p>The migrants <a href=\"https://www.supremecourt.gov/DocketPDF/26/26-426/432892/20261116164637968_26-426%20Brief.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">challenging</a> the administration’s third-country removal policy do not argue that they cannot be deported. Instead, they argue that the process by which the government seeks to remove them violates federal immigration law and the Due Process Clause. They ask to be notified of DHS’s plans to remove them, including being told where they are to be sent, and provided an opportunity to raise any fear-based request for protection.</p><p>The parties’ disagreement over the importance of process echoes the warnings of Justice Robert Jackson, a powerful voice in the middle of the 20th century for procedural fairness’s role in a functioning democracy. To Jackson, due process helps boost the government’s legitimacy as much as it benefits the person accused of illegality. “It is the best insurance for the Government itself against those blunders which leave lasting stains on a system of justice,” he wrote in a dissenting opinion in <a href=\"https://supreme.justia.com/cases/federal/us/345/206/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Shaughnessy v. Mezei</em></a>, a case involving a longtime resident of the United States who left the country to visit his dying mother. After 25 years in the United States, 19 months in Europe “behind the Iron Curtain,” as the majority explained, was enough for immigration officials to bar Ignatz Mezei’s return to the United States. “Whatever the procedure authorized by Congress is, it is due process as far as an alien denied entry is concerned,” it stated, quoting an earlier case, <a href=\"https://supreme.justia.com/cases/federal/us/338/537/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>Knauff v. Shaughnessy</em></a>, in which Jackson also dissented. In that case, Jackson disagreed with his colleagues who allowed immigration officers to exclude from the United States the wife of a U.S. citizen and veteran. As Jackson wrote, “personal confidence in the officials involved does not excuse a judge for sanctioning a procedure that is dangerously wrong in principle.”</p><p>Jackson’s commitment to fair process was grounded in a worry that government decisions clouded in secrecy could easily be abused. When the top U.S. immigration official in Munich, Germany <a href=\"https://babel.hathitrust.org/cgi/pt?id=uiug.30112113376211&amp;seq=673\" target=\"_blank\" rel=\"noopener noreferrer\">said</a> that, in the government’s view, a migrant who applies to come to the United States “has no rights”, Jackson pushed back. “Congress has ample power to determine whom we will admit to our shores and by what means it will effectuate its exclusion policy,” he wrote in <em>Mezei</em>. But if violating immigration law meant “he has no rights at all,” he added, does that mean that immigration officers can enforce immigration law “by any means which happen to seem appropriate to the authorities?” One sentence later, he answered his own question. If officials choose “to eject him bodily into the sea or to set him adrift in a rowboat,” that would “be condemned judicially as a deprivation of life without due process of law.”</p><p>Jackson’s view of the importance of procedural fairness resulted from his unique experience. In addition to his work on the Supreme Court, Jackson <a href=\"https://www.britannica.com/biography/Robert-H-Jackson\" target=\"_blank\" rel=\"noopener noreferrer\">led the U.S. team</a> that prosecuted Nazi-era German leaders at the Nuremberg trials in 1945 and 1946. Having to collaborate with British, French, and Soviet counterparts to devise the process by which high-level officials would be brought to justice, Jackson came to believe, as he stated in <em>Mezei</em>, that “[p]rocedural fairness and regularity are of the indispensable essence of liberty.” Even harsh substantive laws applied fairly were preferable to lax substantive laws applied arbitrarily in Jackson’s view. Contrasting laws in the Soviet Union with those in the United States and United Kingdom, he insisted that “differences in the process of administration make all the difference between a reign of terror and one of law.”</p><p>The Trump administration’s narrow understanding of due process fails to heed Jackson’s warning. In the solicitor general’s view, the executive can enter into deportation agreements with foreign governments and courts are not permitted to “second-guess” those agreements. The executive branch’s willingness to believe a foreign government’s promise that it won’t persecute anyone is good enough, the solicitor general <a href=\"https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">argues</a>. And when Congress chooses to share its deportation plans with a migrant, nothing more is required. “[D]ue process does not license courts to superintend how the political branches execute their removal,” the government <a href=\"https://www.supremecourt.gov/DocketPDF/26/26-426/430567/20261023180105613_26-426ts_DHS_v_DVD_file.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">claims</a>.</p><p>The migrants challenging the Trump administration’s policy disagree with the government’s limited sense of the Due Process Clause’s scope. Relying on other decisions in which the Supreme Court has applied the clause to migrants, they <a href=\"https://www.supremecourt.gov/DocketPDF/26/26-426/432892/20261116164637968_26-426%20Brief.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">argue</a> that it doesn’t just apply; it guarantees “meaningful notice” and an opportunity to be heard. They add that <a href=\"https://www.law.cornell.edu/uscode/text/8/1231\" target=\"_blank\" rel=\"noopener noreferrer\">federal laws</a> enacted by Congress, and regulations adopted by the <a href=\"https://www.ecfr.gov/current/title-8/chapter-I/subchapter-B/part-238\" target=\"_blank\" rel=\"noopener noreferrer\">Justice Department</a> and <a href=\"https://www.ecfr.gov/current/title-8/chapter-V/subchapter-B/part-1240/subpart-A/section-1240.10\" target=\"_blank\" rel=\"noopener noreferrer\">DHS</a>, make this guarantee real by requiring that migrants be told where the government wants to send them and be given a “meaningful opportunity” to raise concerns about their safety.</p><p>Tasked with deciding how broadly to interpret the federal government’s power to send people to third countries, the justices may find themselves grappling with a broader – and unresolved – question of the limits that the Due Process Clause imposes on the federal government. But if the court rejects the migrants’ request to be told where the government wants to send them and to provide a realistic opportunity to express a fear for their safety, Jackson’s parting words in <em>Mezei</em> become newly relevant. “It is inconceivable to me that this measure of simple justice and fair dealing would menace the security of this country. No one can make me believe that we are that far gone.”</p>",
+      "fetchedAt": "2026-12-05T01:55:45.536Z"
+    },
+    {
+      "id": "133745b27a",
+      "url": "https://nautil.us/gift-these-science-books-this-year-1287323/",
+      "title": "Gift These Science Books This Holiday Season - Nautilus",
+      "source": "Nautilus",
+      "author": null,
+      "category": "fun",
+      "wordCount": 1248,
+      "minutes": 6,
+      "published": "2026-12-04T13:00:00.000Z",
+      "content": "<p>We’ve reached the gift-giving portion of the year again. Time to carefully consider the likes and interests of those closest to you and determine the best way for you to convey your love for them. For the more-intellectual types on your list, nothing could be more thoughtful than giving the gift of insight in the form of a book that expands their worldview, lays bare universal truths, or simply tickles their cerebrum. These popular science books could be perfect gifts to consider giving the thinkers in your life this holiday season.</p><p><a href=\"https://www.penguinrandomhouse.com/books/746822/the-co-creation-by-olivia-judson/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>The Co-Creation: How Earth Made Life and Life Made Earth</em></strong></a> <strong>by Olivia Judson</strong></p><p>For evolutionary biologist and science writer <a href=\"https://nautil.us/how-heat-made-life-1287012\" target=\"_blank\" rel=\"noopener noreferrer\">Olivia Judson</a>, the story of how life unfolded on Earth can’t be disentangled from the story of the planet itself. In <em>The Co-Creation</em>, Judson <a href=\"https://nautil.us/the-rise-of-the-fire-creatures-1287034\" target=\"_blank\" rel=\"noopener noreferrer\">interweaves</a> these parallel stories, and the result is an ambitious, thoroughly researched, and provocative work, one which casts a seemingly-familiar story in a new light. </p><p><a href=\"https://press.princeton.edu/books/hardcover/9780691267036/on-time\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>On Time: The Physics that Makes the Universe Tick</em></strong></a> <strong><em></em></strong><strong>by Jim Al-Khalili</strong></p><p>Time is at once intimately familiar and deeply mysterious. It seems to flow, but modern physics says nothing at all about time’s alleged passage. Indeed, some physicists see time itself as a kind of illusion. Scientists speak of the “<a href=\"https://nautil.us/the-mystery-of-times-arrow-234754\" target=\"_blank\" rel=\"noopener noreferrer\">arrow of time</a>,” but thermodynamics describes it one way, quantum physics another. In <em>On Time</em>, British physicist and science communicator Jim Al-Khalili sets out to explain, in layperson-friendly terms, how these various perspectives on time fit together—and why, in his view, time is not only real but also a fundamental part of our universe.</p><p><strong><a href=\"https://www.hachettebookgroup.com/titles/dr-emma-chapman-ph-d/the-echoing-universe/9781541601871/\" target=\"_blank\" rel=\"noopener noreferrer\"><em>The Echoing Universe: How Radio Astronomy Helps Us See the Invisible Cosmos</em></a> by Emma Chapman</strong></p><p>Optical telescopes like the ones perched on mountaintops here on Earth, or the Hubble Space Telescope floating above our heads, have shown us endless cosmic wonders—but radio astronomy, which started delivering deep insights about a century ago, has brought a whole new view of the cosmos. Radio telescopes using antennas or giant dishes have allowed us to glimpse everything from black holes to spinning, super-dense stars known as pulsars; they’ve even shown us evidence of the big bang itself. Astrophysicist Emma Chapman’s <em>The Echoing Universe</em> is a delightful look at the universe beyond what we can see with our eyes and the technology that facilitated the remarkable discoveries. </p><p><a href=\"https://press.princeton.edu/books/hardcover/9780691246222/cloudy-with-a-chance-of-starships?srsltid=AYCX9vJ_2vJIqrPeMJIspX3jRVRiYcl_jB-nK6JFUdDwjS1e7H3pSH1Y\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>Cloudy with a Chance of Starships:</em></strong> <strong><em>How the Drake Equation Reveals the Odds of Life in the Cosmos</em></strong></a> <strong><em></em></strong><strong>by Seven Rasmussen </strong></p><p>At one time or another, most of us have asked the question: Is anyone out there? Or is it possible that we’re alone—that our little planet is the only place where curious creatures look up at the stars? The good news is that we can use science to at least help us frame the question in a rational manner—which is exactly what astrophysicist Seven Rasmussen does in <em>Cloudy with a Chance of Starships.</em> Both entertaining and informative, the book goes beyond Drake’s famous equation to examine how and why we’ve been so captivated by this quest for so many decades. </p><p><a href=\"https://press.uchicago.edu/ucp/books/book/chicago/M/bo280707026.html\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>The Man Who Broke Reality</em></strong></a><strong> by Philip Ball</strong></p><p>Sure, Einstein’s theory of relativity took a bit of getting used to—but it was quantum theory, developed in the 1920s, that was truly discombobulating. And while Werner Heisenberg and Erwin Schrodinger are typically seen as the founders of the transformative theory, it was in Copenhagen, in the laboratory run by the mild-mannered Danish physicist Niels Bohr, that the new physics truly came to life. As veteran science writer <a href=\"https://nautil.us/live-archive\" target=\"_blank\" rel=\"noopener noreferrer\">Philip Ball</a> shows us, Bohr brought a philosopher’s wisdom to the debates over the new theory, as a handful of the brightest minds the world had even known struggled to make sense of the brave new quantum world. <em>The Man Who Broke Reality</em> is an important new biography of one of the giants of 20th-century science. </p><p><a href=\"https://www.hachettebookgroup.com/titles/richard-elwes/huge-numbers/9781541605923/?lens=basic-books\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>Huge Numbers: A Story of Counting Ambitiously, from 4 1/2 to Fish 7</em></strong></a> <strong><em></em></strong><strong>by Richard Elwes</strong></p><p>The crazy thing about numbers is that they just keep going. With an eye on the record books, a man named Jeremy Harper once counted out loud to a million, a task that required 89 days. But a million is peanuts compared to the truly gargantuan numbers that mathematician Richard Elwes guides us through in <em>Huge Numbers</em>, an often mind-bending yet playfully engaging book. Yes, it can be heady—multi-dimensional hypercubes, anyone?—but that’s a small price to pay for a glimpse into the rarified world of truly humongous numbers. </p><p><a href=\"https://www.sourcebooks.com/lost-in-curiosity.html#9781728275970\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>Lost in Curiosity: Field Notes from Scientists' Adventures into the Unknown</em></strong></a> <strong><em></em></strong><strong>by Roberta Kwok</strong></p><p>For anyone who might think of science as a series of breakthroughs—one eureka moment after another—science writer Roberta Kwok would like a word. Sure, there are occasional moments of brilliant insight. But there’s also a lot of planning and Zoom meetings and grant-writing and, in general, thankless grunt-work. In <em>Lost in Curiosity</em>, we tag along as the author visits laboratories and far-flung research sites, in the hope of achieving a more nuanced view of science and scientists. While the path to publishable results may be long and arduous, Kwok shows us there is ample passion, dedication, and a deep commitment to learning and discovery churning away in the background. </p><p><a href=\"https://www.penguinrandomhouse.com/books/840468/god-ai-by-toby-walsh/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>God AI: What to Expect When Machines Outsmart Us</em></strong></a> <strong>by</strong> <strong>Toby Walsh</strong></p><p>Even the most casual zeitgeist-watchers will be aware that something big, perhaps civilization-changing, is happening. Some believe that the dawning AI age will, on balance, be a good thing, greatly bolstering the pace of scientific discovery, offering cures to a slew of intractable illnesses, and more. Others are predicting various versions of AI-induced doomsday (or, at a minimum, displacing humans in one line of work after another). Toby Walsh, a professor of Artificial Intelligence at the University of New South Wales, doesn’t say point-blank which direction we’re headed—but he does a stellar job of guiding us through the latest developments, helping us prepare for an AI-is-everywhere future, however it may unfold.</p><p><a href=\"https://www.penguinrandomhouse.com/books/208081/the-boundless-deep-by-richard-holmes/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>The Boundless Deep: Young Tennyson, Science, and the Crisis of Belief</em></strong></a> <strong>by Richard Holmes</strong></p><p>Brilliant biographer of the Romantic era, Richard Holmes turns his talents on Alfred Lord Tennyson to reveal how the poet embodied the social earthquake of science in Victorian times. Tennyson was hugely influenced by geologist Charles Lyell, who exposed Earth’s deep past, showing how, contrary to the Bible, plant and animal species had and always would go extinct. “It’s difficult to appreciate today what a bewildering impact this would have had back then,” Holmes writes. <em>The Boundless Deep</em> presents the life of the poet as never before. Tennyson, we learn, turned science into poems that can still shake readers to their cores.</p><p><a href=\"https://direct.mit.edu/books/book/6216/Why-Is-the-World-So-Beautiful-Our-Minds-in-Search\" target=\"_blank\" rel=\"noopener noreferrer\"><strong><em>Why is the World so Beautiful? Our Minds in Search of Nature’s Rhymes</em></strong></a> <strong>by Nicholas Humphrey</strong></p><p>From the reflection of the moon on a mountain lake to the delicate notes of a sonata, the beauty we find in the world often feels elusive. What is it for? In his new book, neuropsychologist <a href=\"https://nautil.us/what-makes-life-beautiful-1285942\" target=\"_blank\" rel=\"noopener noreferrer\">Nicholas Humphrey</a> takes inspiration from the poet Gerard Manley Hopkins to argue that all beauty is based in rhyme, likeness tempered by difference. We seek these graceful patterns out, Humphrey argues, because they help us build models of the world, and we are so moved by them, he says, because they suggest some kind of creator at work. It’s a provocative tour of a bold idea for anyone interested in human aesthetics. </p><p><em>Enjoying</em> <a href=\"https://nautil.us/\" target=\"_blank\" rel=\"noopener noreferrer\">Nautilus</a><em>? Subscribe to our free</em> <a href=\"https://nautil.us/newsletter/?_sp=c43011db-6fcf-42f2-a38c-e033b87a4a1d.1759265717430\" target=\"_blank\" rel=\"noopener noreferrer\"><em>newsletter</em></a>.</p>",
+      "fetchedAt": "2026-12-05T01:55:45.448Z"
+    },
+    {
+      "id": "f142c15de8",
+      "url": "https://www.rockpapershotgun.com/eas-always-wanted-everything-to-be-a-live-service-bioware-vet-mark-darrah-on-ea-treating-the-mass-effect-dev-as-just-an-afterthought",
+      "title": "\"EA's always wanted everything to be a live service\": BioWare vet Mark Darrah on EA treating the Mass Effect dev as \"just an afterthought\"",
+      "source": "Rock Paper Shotgun",
+      "author": "Oisin Kuhnke",
+      "category": "gaming",
+      "wordCount": 536,
+      "minutes": 3,
+      "published": "2026-11-28T18:53:00.000Z",
+      "content": "<p>That feeling certainly still seems to be the case</p>\n    \n  \n  \n  \n  \n            <p>\r\nBioWare are obviously predominantly known and loved for their single-player RPG output, given that that's where their origins lie and they found their greatest strengths amongst the likes of <a href=\"https://www.rockpapershotgun.com/games/mass-effect\" target=\"_blank\" rel=\"noopener noreferrer\">Mass Effect</a> and <a href=\"https://www.rockpapershotgun.com/games/dragon-age\" target=\"_blank\" rel=\"noopener noreferrer\">Dragon Age</a>. Of course, they've also worked on some big series like Star Wars, and it's for that reason, and the fact they were specifically working on a Star Wars MMO, that BioWare vet Mark Darrah thinks EA decided to acquire the studio.\r\n</p>\n<p>\r\nSpeaking to Pembridge TV (ta, <a href=\"https://www.gamesradar.com/games/mmo/biowares-rpgs-were-just-an-afterthought-to-ea-which-wanted-star-wars-the-old-republic-and-hated-it-for-failing-to-deliver-world-of-warcraft-numbers-dragon-age-producer-says/\" target=\"_blank\" rel=\"noopener noreferrer\">GamesRadar</a>), Darrah explain that \"EA's always wanted everything to be a live service. They just didn't use that language in the past. Back in the days before Destiny, the thing that was seen as the successful live service model was the MMO. Everyone wanted an MMO. <a href=\"https://www.rockpapershotgun.com/games/world-of-warcraft\" target=\"_blank\" rel=\"noopener noreferrer\">World of Warcraft</a> came out and totally redefined the space. Everyone wanted a World of Warcraft killer. I mean, it was Star Wars. Surely it could be the World of Warcraft killer.\"\r\n</p>\n\n<p>\r\nThat World of Warcraft killer was meant to be <a href=\"https://www.rockpapershotgun.com/games/star-wars-the-old-republic\" target=\"_blank\" rel=\"noopener noreferrer\">Star Wars: The Old Republic</a>, an MMO follow-up to the singleplayer Knights of the Old Republic. You can see why a mind poisoned by graphs and charts and business would find this appealing. The problem was that The Old Republic was being made by the newer BioWare Austin, whereas the singleplayer releases were being continued at the original Edmonton studio. And thusly, EA bought the whole lot of them, alongside Pandemic who at the time were making <a href=\"https://www.rockpapershotgun.com/games/star-wars-battlefront\" target=\"_blank\" rel=\"noopener noreferrer\">Star Wars: Battlefront</a>, leaving the Edmonton studio a bit in the lurch.\r\n</p><p>\r\n\"It's like, 'okay, well, they really want Star Wars: The Old Republic. They want the MMO. They obviously want [Battlefront],'\" Darrah said. \"Then it's like, 'oh, and they're getting BioWare Edmonton.' For me, and for many people in Edmonton at the time of the acquisition, it looked like EA was buying Star Wars: The Old Republic and Pandemic and getting BioWare Edmonton as a side effect.\" \r\n</p>\n<p>\r\nUltimately The Old Republic wasn't as popular as EA wanted it to be. \"EA hated SWTOR from the beginning,\" Darrah explained. \"They wanted it really bad, but all indication - and someone from Austin could probably speak to this more than me - it always seemed to me like they wanted it gone pretty much from the instant it launched and didn't hit its numbers. They never wanted to invest in it. They always wanted to push it out of the conversation. They talked about pulling people off of it for a really long time. But it did generate money.\"\r\n</p>\n<p>\r\nDarrah did note that The Old Republic eventually \"more than paid for itself,\" it's just that it took a while. \"The probably single best return on investment that EA got was BioWare Edmonton, even though it seemed like we were just an afterthought.\" Obviously, unfortunately, after years of continuing that fruitless live service endeavour, forcing BioWare into making types of games they aren't known for, the studio has now been shut down, with the latest (lightly leaked) Mass Effect no longer in development. And once again, it all just seems to come back to Star Wars for EA. Continued solidarity with all those affected by BioWare closure.\n</p>",
+      "fetchedAt": "2026-12-03T20:13:42.229Z"
+    },
+    {
+      "id": "4234bca0a1",
+      "url": "https://www.rockpapershotgun.com/drone-pilots-have-come-to-cyber-knights-flashpoint-the-stealth-tactics-games-most-complex-class-yet-alongside-a-pet-system-and-the-promise-of-assassin-cats",
+      "title": "Drone Pilots have come to Cyber Knights: Flashpoint, the stealth tactics game's \"most complex\" class yet, alongside a pet system and the promise of \"assassin cats\"",
+      "source": "Rock Paper Shotgun",
+      "author": "Edwin Evans-Thirlwell",
+      "category": "gaming",
+      "wordCount": 704,
+      "minutes": 4,
+      "published": "2026-11-27T12:00:00.000Z",
+      "content": "<p>Heista la vista, baby</p>\n    \n  \n  \n  \n  \n            <p>\r\nHow dare you accuse me of being a friendless loser! I have loads of friends! Their names are R2-D2 and Clippy and Arnold and Rosie the Maid. They all live in my rucksack, ready and waiting should I need somebody to dupe a security guard or fill the air around me with explosive chaff. All except Clippy, that is. He's too chonky to stuff in a bag, which can make for tricky mission extractions, but he compensates for that with his generous selection of *voice drops six octaves* FULLY LOADED AUTOCANNONS.\r\n</p>\n<p>\r\nWith friends like these, who needs human allies? It's time to play stealth tactics sim <a href=\"https://www.rockpapershotgun.com/games/cyber-knights-flashpoint\" target=\"_blank\" rel=\"noopener noreferrer\">Cyber Knights: Flashpoint</a> the way it was meant to be played: skulking in a hole while buzzing, clanking mechabastards cleanse the map of any and all defenders. Don't spare the lead, Rosie. You were not built to understand mercy.\r\n</p>\n<p>\r\nLet's try that again: wireheady heist-me-do Cyber Knights: Flashpoint has received a major update adding a new player class, the Drone Pilot, billed by developers Trese Brothers as \"the most complex\" and among the most \"flexible\" of the game's Neuromantic vocations. The Drone Pilot arrives alongside a new pet system they'll be using down the road for \"warhunds and assassin cats\". Right now, though, the only \"pets\" at your disposal appear to be those drones. Here's what they're good for: \"jamming enemy systems, disabling security devices in passing, hijacking enemy drones to turn on their own side, or trailing fields of shredding nano-chaff and squad-boosting support zones wherever the drone flies.\"\r\n</p>\n<p>\r\nDrones come in three types, light (fast and best for stealthy support), medium (a mix of support and combat-oriented), and heavy (flying forts and/or stomping murder mechs). Light or medium drones are deployed from your backpack, and auto-extract when you do, no matter where they are. Heavy drones deploy alongside you at mission start, and have to be within nine metres of you when you extract, potentially trapping you on the map. Each drone chassis has its own weapon and armour setup, plus a choice of modules that grant Talents (abilities).\r\n</p><p>\r\nWhile rolling a Drone Pilot might seem like an opportunity to forgo any and all squidgy organic accomplices, the big catch is that Drone Pilots and their mecha mates share action and movement points. While using the Full Pilot talent, you can transfer AP to a drone so that it can move and fight like a full separate character. While using the Auto-Pilot talent, you'll only share bonus MP. There's also the option to multi-class, with Trese Brothers noting that \"dipping into another class can significantly increase their flexibility or buff their personal abilities with just a few talents from an alternate tree\".\r\n</p>\n<p>\r\nAs for how you'll get your hands on the Drone Pilot class, their costs make them a poor fit for teams with a power level below three, so they aren't among the New Game options. You'll be able to recruit them in the Underworld Hub and also, turn characters into drone pilots once you acquire a Pilot Wire cybernetic implant and the requisite cyber surgery. The Pilot Wire uses up a Deep Brain slot, making the class incompatible with the Hacker or Wireghost classes. Beyond that, you can reach out to a smuggler or broker to get access to new and better drones and pilot cybernetics.\r\n</p>\n<p>\r\nPettable killdroids aside, Trese Brothers are continuing work on Cyber Knight's mod support. The latest update adds features for official language translation mods and Attribute bonus tweaking, alongside expanded Legwork options. They're also labouring away on a modkit preview project of some kind. <a href=\"https://store.steampowered.com/news/app/1021210/view/708914968608638109?l=english\" target=\"_blank\" rel=\"noopener noreferrer\">Read more on Steam.</a></p>\n<p>New to Cyber Knights? Congratulations on digesting all the above gibberish about weaponised WALL-Es. I can only assume you read the whole thing in hopes of further talk of \"assassin cats\", but alas, Trese Brothers are maintaining an ominous silence. Instead, here is what Nic Reuben (RPS in peace) had to say about the game in <a href=\"https://www.rockpapershotgun.com/cyber-knights-flashpoint-review\" target=\"_blank\" rel=\"noopener noreferrer\">our 2025 review</a>: \"Don't let its initial cyber-posturing and sheer amount of systems intimidate you. Cyber Knights: Flashpoint is wider than it is oppressively deep, while still being rich enough to offer up some excellently tense and entertaining stealth tactics.\"\r\n</p>",
+      "fetchedAt": "2026-12-02T17:51:40.437Z"
+    },
+    {
+      "id": "7b64d8d367",
+      "url": "https://theconversation.com/georgians-mark-2-years-of-pro-eu-demonstrations-defying-campaign-to-wear-protesters-down-296546",
+      "title": "Georgians mark 2 years of pro-EU demonstrations – defying campaign to wear protesters down",
+      "source": "The Conversation",
+      "author": "@reginasmyth",
+      "category": "fun",
+      "wordCount": 1311,
+      "minutes": 7,
+      "published": "2026-11-25T13:38:58.000Z",
+      "content": "<p>For months on end, Georgians have braved the elements and long odds to protest their government’s suspension of the former Soviet country’s bid to join the European Union. On Nov. 28, 2026, those pro-democracy campaigners will mark a milestone – two years of sustained, if declining, protest.</p>\n<p>Hailed as a beacon of democracy following its independence from the Soviet Union in 1991, Georgia has of late been increasingly held up as <a href=\"https://www.cfr.org/articles/dangers-democratic-backsliding-georgia\" target=\"_blank\" rel=\"noopener noreferrer\">an example</a> of <a href=\"https://doi.org/10.1353/jod.2016.0012\" target=\"_blank\" rel=\"noopener noreferrer\">democratic backsliding</a>: the slow, persistent erosion of democratic institutions. Indeed, the 2025 <a href=\"https://www.eiu.com/n/campaigns/democracy-index-2025/\" target=\"_blank\" rel=\"noopener noreferrer\">Economist Democracy Index</a> — an annual benchmark of global democratic health — found that Georgia had fallen 20 places on the list since 2017.</p>\n<p>The formal hallmarks of democratic systems remain visible: Elections are held, parliaments vote and political parties organize. At the same time, <a href=\"https://www.hrw.org/news/2026/03/13/new-osce-report-finds-sharp-democratic-backsliding-in-georgia\" target=\"_blank\" rel=\"noopener noreferrer\">democratic institutions are compromised</a> by political leaders, parties, police, courts and legislators – who use their resources to <a href=\"https://www.amnesty.org/en/latest/news/2026/06/georgia-authorities-built-coordinated-system-to-crush-dissent-and-entrench-power/\" target=\"_blank\" rel=\"noopener noreferrer\">stifle dissent</a> and <a href=\"https://scholarlycommons.law.emory.edu/elj/vol73/iss5/4/\" target=\"_blank\" rel=\"noopener noreferrer\">compromise democratic institutions</a> .</p>\n<p>These leaders commonly target electoral fairness without committing blatant fraud. For example, <a href=\"https://eu.boell.org/en/2024/10/29/2024-elections-georgia-descent-hegemonic-authoritarianism\" target=\"_blank\" rel=\"noopener noreferrer\">public sector workers</a> such as teachers are threatened with job loss if they do not vote for the government, or <a href=\"https://transparency.ge/en/post/misuse-administrative-resources-parliamentary-elections-2024-interim-report\" target=\"_blank\" rel=\"noopener noreferrer\">local governments</a> are rewarded for producing votes during elections. Critics allege that <a href=\"https://www.amnestyusa.org/reports/anatomy-of-repression-georgia-500-days-of-protest-crackdown-and-resilience/\" target=\"_blank\" rel=\"noopener noreferrer\">biased laws</a> and politicized court cases <a href=\"https://ipi.media/georgia-an-escalating-media-freedom-crisis/\" target=\"_blank\" rel=\"noopener noreferrer\">eliminate independent media</a> and jail opposition leaders.</p>\n<p>Backsliding governments also use <a href=\"https://susan-stokes.com/books/book-info/backsliders.html\" target=\"_blank\" rel=\"noopener noreferrer\">disinformation and rhetoric</a> to create confusion and fear. Using these tactics, critics allege, the ruling populist right, pro-Russian Georgian Dream government continues to undermine the fragile democracy. With many feeling unable to fight back through elections and parliamentary debates, Georgians have taken <a href=\"https://www.journalofdemocracy.org/articles/the-source-of-georgias-democratic-resilience/\" target=\"_blank\" rel=\"noopener noreferrer\">to the streets</a>.</p>\n<p>I am a member of a research project <a href=\"https://reginasmyth.com/research/\" target=\"_blank\" rel=\"noopener noreferrer\">that explores</a> how national protests in countries with fragile democratic institutions create legacies that can influence politics over the long term. In Georgia, that work is based on interviews with leaders from across civic and political life. These interviews point to a widespread view that the government is actively attempting to erode protest just as critics of the government feel it has eroded institutions. So far, the government has not crushed the movement with a campaign of lethal force. Rather, it has tried to use lower-level, but sustained, suppression tactics in hopes of inducing <a href=\"https://afsee.atlanticfellows.lse.ac.uk/en-gb/blogs/unjust-tackling-activist-burnout-in-an-unequal-world-why-it-matters-and-what-we-can-do-about-it\" target=\"_blank\" rel=\"noopener noreferrer\">burnout in the opposition</a> and getting civil society to <a href=\"https://doi.org/10.1111/socf.70085\" target=\"_blank\" rel=\"noopener noreferrer\">disengage</a>.</p>\n<h2>The seeds of popular uprising</h2>\n<p>In Georgia, the roots of protest are deep in the struggle for independence from the Soviet Union and the influence of Russia under the leadership of Vladimir Putin. In 2003, Georgians launched the <a href=\"https://www.journalofdemocracy.org/articles/georgias-rose-revolution/\" target=\"_blank\" rel=\"noopener noreferrer\">Rose Revolution</a> – the first in a series of actions across the former Soviet states called the <a href=\"https://doi.org/10.1353/jod.0.0010\" target=\"_blank\" rel=\"noopener noreferrer\">Color Revolutions</a> – to support democracy and autonomy from the Russian Federation. </p>\n\n<p>The Georgian Dream emerged as a socially conservative opposition party in 2012 under the leadership of the billionaire Bidzina Ivanishvili and won a majority of seats in parliamentary elections. Many analysts at the time saw the party as a <a href=\"https://doi.org/10.1353/jod.2013.0002\" target=\"_blank\" rel=\"noopener noreferrer\">new chance</a> to consolidate democracy. Yet unable to provide <a href=\"https://jamestown.org/five-years-taking-power-georgian-dreams-promises-remain-unfulfilled/\" target=\"_blank\" rel=\"noopener noreferrer\">economic gains</a>, the party instead embarked on a platform consistent with pro-Russian security policies, which critics allege were rife with <a href=\"https://gip.ge/wp-content/uploads/2024/10/Policy-Memo-76-1.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">political manipulation, and false rhetoric</a> that undermined democracy. In <a href=\"https://www.rferl.org/a/thousands-stage-anti-government-protest-in-tbilisi/30175687.html\" target=\"_blank\" rel=\"noopener noreferrer\">2019</a>, Georgians took to the streets to contest <a href=\"https://www.hrw.org/news/2019/11/15/protests-erupt-georgia-over-failed-electoral-reforms\" target=\"_blank\" rel=\"noopener noreferrer\">failed electoral reforms</a> and growing Russian influence through Ivanishvili’s governance.</p>\n<p>By 2023, <a href=\"https://www.bbc.com/news/world-europe-64893359\" target=\"_blank\" rel=\"noopener noreferrer\">tens of thousands</a> of Georgians filled Rustaveli Avenue in the capital of Tbilisi to oppose a law designed to shutter civic organizations and independent media. The so-called <a href=\"https://www.cfr.org/articles/dangers-democratic-backsliding-georgia\" target=\"_blank\" rel=\"noopener noreferrer\">Russia Law</a> borrowed heavily from the Kremlin’s tactics to eliminate opposition to the Putin government in Russia. Many Georgians understood the law as an attack on democracy and celebrated when the ruling party, Georgian Dream, <a href=\"https://www.politico.eu/article/georgia-tbilisi-government-abandons-russia-putin-style-foreign-agent-bill/\" target=\"_blank\" rel=\"noopener noreferrer\">withdrew its bill</a>. </p>\n<p>A year later, as new elections approached, the party reintroduced the law, provoking renewed protest. This time it passed. A few months later, <a href=\"https://www.amnesty.org/en/documents/eur56/1115/2026/en/\" target=\"_blank\" rel=\"noopener noreferrer\">preelection polls</a> showed the opposition parties leading, but expectations of victory evaporated when Georgia Dream secured 54% of vote – an outcome that critics raised as a possible indicator of <a href=\"https://css.ethz.ch/content/dam/ethz/special-interest/gess/cis/center-for-securities-studies/pdfs/caucasusanalyticaldigest-141.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">electoral manipulation</a>. </p>\n<p>Then, on Nov. 28, 2024, the new government put Georgia’s <a href=\"https://www.politico.com/news/2024/11/30/us-suspends-partnership-georgia-00192044\" target=\"_blank\" rel=\"noopener noreferrer\">European Union bid on hold</a> until 2028. Many Georgians have long seen EU membership as a path forward to <a href=\"https://www.thenewfederalist.eu/the-pro-european-attitude-of-georgian-youth-ideals-frustrations-and-the\" target=\"_blank\" rel=\"noopener noreferrer\">economic growth</a> and <a href=\"https://www.vox.com/world-politics/389362/georgia-protests-eu-georgian-dream-russia\" target=\"_blank\" rel=\"noopener noreferrer\">democratic protections</a>. In light of Russia’s 2008 occupation of Georgian territory and 2022 full-scale war in Ukraine, Georgians also perceived <a href=\"https://www.theguardian.com/world/2022/mar/07/georgia-expedites-eu-application-in-policy-u-turn-russia-ukraine\" target=\"_blank\" rel=\"noopener noreferrer\">EU membership</a> as a bulwark against Russian intervention.</p>\n<p>Fueled by feelings of betrayal over the reversal on EU membership, crowds <a href=\"https://www.journalofdemocracy.org/online-exclusive/georgias-battle-for-freedom/\" target=\"_blank\" rel=\"noopener noreferrer\">poured back</a> onto Rustaveli Avenue, <a href=\"https://cepa.org/article/between-east-and-west-georgia-hangs-in-the-balance/\" target=\"_blank\" rel=\"noopener noreferrer\">reaching a peak</a> of 170,000-200,000 protesters. Several hundred activists have returned every day since.</p>\n<h2>The government’s plan for opposition burnout</h2>\n<p>Over the course of two years, Georgian protesters have faced <a href=\"https://apnews.com/article/georgia-russia-crackdown-protests-european-union-40cef7f965eb796ab23443f1c66d439b\" target=\"_blank\" rel=\"noopener noreferrer\">chronic and unpredictable violence</a> rather than a decisive crackdown. By <a href=\"https://www.amnesty.org/en/documents/eur56/1115/2026/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Amnesty International’s count</a>, thousands have been arrested, hundreds beaten in the streets or abused in custody, and more than 150 imprisoned after politically motivated trials.</p>\n<p>In general, however, the Georgian government’s tactic for countering the protest movement has been to avoid mass violence in lieu of targeted attacks on protest leaders and subtler means to discourage new activists. Fines for protest rose tenfold between 2024 and 2026 to double the average Georgian’s monthly income, leading <a href=\"https://www.amnesty.org/en/documents/eur56/1115/2026/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Amnesty International</a> to conclude that Georgia’s courts have become tools for “financially exhausting protesters.” Meanwhile, <a href=\"https://www.hrw.org/news/2025/12/04/georgia-repressive-laws-effectively-criminalize-peaceful-protests\" target=\"_blank\" rel=\"noopener noreferrer\">repeat offenses for participating in a demonstration</a> have become crimes.</p>\n\n<p>These actions have steadily increased the costs of protesting, driving activists from the streets due to a multitude of reasons related to risk, personal safety and fear. In our research, we protect the people we interviewed from state retaliation by making them anonymous.</p>\n<p>The effects of these costs are clear in their statements.</p>\n<p>“We don’t say it openly,” an investigative journalist and editor told us. “But the truth is, we were exhausted, depleted — and that’s the state we were in when the election campaign started.” </p>\n<p>Another pro-European student movement member said, “Human resources are exhausted. You can’t expect 300,000 or 100,000 or even 20,000 people to march from Ilia University to Parliament every single day for 200 or 300 days straight. People have jobs, lives, personal struggles, and you can’t ask them to drop everything every day.” </p>\n<p>Overall, our interviews with a variety of civil society leaders and protest supporters found that exhaustion was widespread and that a declining amount of people had the physical, financial or emotional capacity to stand every day. </p>\n<p>Still, leaders remain hopeful that the nightly protests will provide a platform for renewed activism when the next opportunity for challenging the government presents itself. As the same pro-European student movement member argued: “I believe that will change. Let’s say Georgians are just on a kind of protest vacation. I hope we’ll be back out there again, all together, very soon.”</p>\n<p>For now, there exists an effective stalemate between the protest movement and the government. The movement endures but has not broken through, and I believe the government cannot crush it because it fears the student leader is right — and the protest vacation might end. </p>\n<h2>The implications beyond Georgia</h2>\n<p>For a generation of Georgians invested in building democracy, the past two years have shown how quickly democratic gains can be undone.</p>\n<p>Still, as the anniversary of nightly protests approaches, many Georgians point to Serbia, where <a href=\"https://www.journalofdemocracy.org/online-exclusive/how-serbian-students-created-the-largest-protest-movement-in-decades/\" target=\"_blank\" rel=\"noopener noreferrer\">student protesters</a> also took the streets in November 2024 and forced an early election on Oct. 25, 2026. The same Serbian students formed an opposition bloc that won a parliamentary majority that <a href=\"https://www.nytimes.com/2026/10/27/world/europe/serbia-student-list-news-media-vucic.html\" target=\"_blank\" rel=\"noopener noreferrer\">unseated an entrenched and increasingly autocratic leader</a>. </p>\n<p>Georgian Dream understands this threat and has proposed a ban on opposition parties, closing the route that Serbia’s students used.</p>\n<p>Yet a policy of attrition has its risk, as ruling in that manner can further erode legitimacy and incur the high costs of keeping elites loyal. In the meantime, the protests continue, which could yet provide oxygen for renewed opposition when a new crisis arises. </p>\n<p><em>Tinatin Genebashvili, a U.S.-based Georgian researcher and founder of Research Hub, contributed to this article.</em></p>",
+      "fetchedAt": "2026-12-01T17:21:55.651Z"
+    },
+    {
+      "id": "1087219e64",
+      "url": "https://www.eurogamer.net/citizen-sleeper-creator-gen-ai-human-made-games-signet-city",
+      "title": "We are already in a world where gen-AI is pushing people to promote games as human-made, Citizen Sleeper creator says",
+      "source": "Eurogamer",
+      "author": "Robert Purchese",
+      "category": "gaming",
+      "wordCount": 906,
+      "minutes": 5,
+      "published": "2026-11-26T14:18:20.000Z",
+      "content": "<p>\"There is a real threat.\"</p>\n    \n  \n  \n  \n\n            <p><a href=\"https://www.eurogamer.net/games/citizen-sleeper\" target=\"_blank\" rel=\"noopener noreferrer\">Citizen Sleeper</a> creator Gareth Damian Martin - also known by their studio name <a href=\"https://jumpovertheage.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Jump Over the Age</a> - believes we're reaching a point of gen-AI saturation whereby game-makers are starting to counter-promote games as being human-made.</p>\n<p>\"We already are. Yeah, yeah, yeah. 100 percent,\" Damian Martin told me in an interview, while <a href=\"https://www.eurogamer.net/citizen-sleeper-signet-city-fungalpunk-1980s-rpg\" target=\"_blank\" rel=\"noopener noreferrer\">discussing their striking new game Signet City</a>. \"That was already something that my publisher [Fellow Traveller] was saying they want to do with my games more, especially with me doing the art this time as well. Yeah, 100 percent - it's going to give rise to that.\"</p>\n\n<p>It's a label I haven't seen circulating in games yet, but we have seen an increase in the number of AI disclosures for games being sold on Steam, and many videos on YouTube now carry 'No AI' badges, in an effort to stand out from the torrent of videos made using gen-AI. We are already seeing <a href=\"https://www.eurogamer.net/games-without-ai-steam-event\" target=\"_blank\" rel=\"noopener noreferrer\">Steam events dedicated to games without any AI usage whatsoever</a>. Things are clearly changing.</p><p>Damian Martin told me \"the only good thing\" that could come from gen-AI use is a bounce-back effect of people noticing and cherishing human-made things more. They were reminded of this while looking at a Rembrandt sketch while doing a brief stint in art school ahead of Signet City (the art in the Citizen Sleeper games was commissioned, but the art in Signet City is done by them). In the sketch, the faces had been scribbled out, presumably because Rembrandt didn't like the work he'd done. They were scribbles that revealed the humanity of the creator.</p>\n<blockquote><em>\"I exist in this space where the idea that I would use AI is kind of mad\" -Gareth Damian Martin</em></blockquote>\n<p>\"You suddenly remember that trying to represent a human face by using a pencil and a piece of paper is something that's been happening for hundreds of years,\" Damian Martin said. \"So when you do it, you're connecting to an entire history of that challenge and that opportunity, and it's fascinating to me to engage and be part of that. It's really beautiful.</p>\n<p>\"If AI makes us notice that more,\" they added, \"then I think that's great. If we can make a counter-punch, if we can find that energy, that's great. I certainly think if it gives value to human-made things, in a way that perhaps we'd been forgetting, then that's the only good thing that can come from that process.\"</p><p>To be clear, Damian Martin is not using gen-AI in making Signet City, a game about being a parasite in people's heads in a fictional version of Newcastle in the 1980s and then influencing what they do. It's a game with a distinct hand-drawn look, presented in a thick-lined, moody black-and-white way, and with bleak industrial backgrounds and post-punk influences and energy. Indeed, the idea Damian Martin <em>would</em> use gen-AI in any way runs counter and contrary to what they're known for.</p>\n<p>\"I exist in this space where the idea that I would use AI is kind of mad,\" they said. \"It's a bit like me saying, 'I'm going to start buying all of my art materials from the asset store on Unity.' The reason people buy my games is because they come from me, and the only evidence I have - the only thing I can trust - is my own expression and identity. That's the thing that's worked for me; there's no other judgeable thing. So I'm working to put <em>more</em> of that into my games.</p>\n\n<p>\"But there is a real threat,\" they added, \"and the reason there is a real threat in the wider games industry is because it's an industry, and people who work on games for big companies, in my experience, are treated very poorly. They are not respected as human beings in a lot of cases. So why would they not be replaced by machines if the people who pay their wages do not even respect their human nature? They do not respect their creativity. We've seen such a <em>lack </em>of respect for expression, for directors, for individuals within games.\"</p>\n<blockquote><em>\"We do have to be vigilant, and we do have to be loud and say stuff, and say that it's not okay for us, because otherwise it will happen\"</em></blockquote>\n<p>\"When something is industrial production and it doesn't care about the people involved, then it doesn't care whether they're machines or they're people as long as the work happens, and that's the real threat,\" they reiterated. \"So we do have to be vigilant, and we do have to be loud and say stuff, and say that it's not okay for us, because otherwise it will happen. It just seems inevitable that you would try to automate these things because it's easier than having employees; that's the kind of horrible logic of industry, unfortunately. But that doesn't really concern me because I'm operating in a completely different mode.\"</p>\n<p>Signet City currently has no release date but was said to be halfway through development when announced this summer. <a href=\"https://www.eurogamer.net/games/citizen-sleeper-2-starward-vector\" target=\"_blank\" rel=\"noopener noreferrer\">Citizen Sleeper 2</a> - Damian Martin's most recent game - was released at the beginning of 2025. It's a sequel that introduced more pressure into the heartwarming sci-fi, dice-rolling, role-playing series, and I thought it better for it. \"With a new found sense of tension, and showpiece Contract missions, Citizen Sleeper is transformed. This follow-up has improved the RPG formula in every way,\" I wrote in <a href=\"https://www.eurogamer.net/citizen-sleeper-2-review\" target=\"_blank\" rel=\"noopener noreferrer\">my Citizen Sleeper 2 review</a>.</p>",
+      "fetchedAt": "2026-11-30T01:28:28.912Z"
+    },
+    {
+      "id": "6f1bc1e81c",
+      "url": "https://restofworld.org/2026/ghana-ai-lab-minohealth-bioweapons-threat-dna-synthesis-regulation/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+      "title": "The small African lab sounding the alarm on AI bioweapons",
+      "source": "Rest of World",
+      "author": null,
+      "category": "tech",
+      "wordCount": 1411,
+      "minutes": 7,
+      "published": "2026-11-16T11:00:23.000Z",
+      "content": "<p>Out of curiosity, researchers at a small artificial intelligence lab in Accra, Ghana, removed the guardrails on their drug discovery AI model in 2024. They asked it to design toxins instead.</p>\n<p>The model produced designs for 1,020 proteins and 5,000 small molecules. The researchers never made any of them in a lab, but software that predicts how poisonous a substance is scored all of them as likely toxic. Some of them resembled ricin, a deadly poison. The study was <a href=\"https://arxiv.org/abs/2505.17154\" target=\"_blank\" rel=\"noopener noreferrer\">uploaded to the preprint server arXiv</a> in May 2025.</p>\n<p>“We were all shocked,” Darlington Akogo, founder of MinoHealth AI Labs, told <em>Rest of World. </em></p>\n<p>For Akogo, the results also raised a new question: If someone took designs like these to a company that makes DNA to order, would anyone stop them? </p>\n<p>Across Africa, the need to regulate DNA synthesis providers is now echoing through the highest levels of government, Brenda Obuya, a senior official at Kenya’s Ministry of Information, Communications and the Digital Economy, told <em>Rest of World.</em> </p>\n<p>Akogo has traveled the world warning that AI poses an existential bioweapons threat. He discussed it on the sidelines of the <a href=\"https://www.linkedin.com/posts/darlington-akogo-8628b78b_we-had-a-remarkable-session-at-the-world-ugcPost-7325204361251287040-g0-b/\" target=\"_blank\" rel=\"noopener noreferrer\">World Bank Group and International Monetary Fund</a> Spring Meetings held in Washington, D.C., last year. He discussed the broader risk over dinner with Microsoft co-founder Bill Gates in 2023, whom he described as “on the fence” at the time. This year, Gates has issued numerous public warnings. “A.I. has crossed the threshold that its ability to empower a bioterrorist to kill hundreds of millions, that exists today,” he said on <a href=\"https://www.youtube.com/watch?v=A_156w0aYtU\" target=\"_blank\" rel=\"noopener noreferrer\"><em>The Ezra Klein Show</em></a> in September. The study has been discussed within Interpol, showing just how far it has reached.</p>\n<p>“I think the fact that the Ghanaian AI lab examined this and highlighted the potential for misuse shows that African institutions are contributing to … potentially to the governance [of AI],” Adam Abdullahi, a fellow at the International Biosecurity and Biosafety Initiative for Science, told <em>Rest of World</em>. </p>\n<p>LLMs have become even more capable since the study came out and the barrier for entry has lowered, Ayantola Alayande, a researcher at the Global Center on AI Governance, told <em>Rest of World.</em> “It wouldn’t be a surprise now to see even … [lay] users generate this sort of output via chatbots.”</p>\n\t\n<p><strong>Dual use</strong></p>\n<p>Scholars have long warned about AI’s bioweapons threat, but it is only recently that AI systems have truly outperformed Ph.D.-level <a href=\"https://www.aisi.gov.uk/blog/5-key-findings-from-our-first-frontier-ai-trends-report\" target=\"_blank\" rel=\"noopener noreferrer\">biologists</a>. </p>\n<p>In 2022, <a href=\"https://www.nature.com/articles/s42256-022-00465-9\" target=\"_blank\" rel=\"noopener noreferrer\">scientists at a U.S. drug company</a> ran a similar experiment as the MinoHealth team. They built a generative machine learning software that produced designs for possible chemical weapons. </p>\n<p>What is different with the MinoHealth Lab study, Akogo said, is the kind of AI involved. His team used a general purpose LLM trained for biology and drug discovery. </p>\n<p>Researchers have since gotten a number of LLMs to drop their inbuilt safeguards in a process called “jailbreaking”, and generated bioweapons advice and other kinds of hazardous content. This includes Kimi, by the Chinese company Moonshot AI; Grok; Claude; and ChatGPT, <strong></strong>said <strong></strong>Peter Garraghan, founder of AI security company Mindgard<em>.</em> All it takes is persistence and creativity with language to learn how to phrase requests to the model, he told <em>Rest of World</em>.</p>\n<p>“You don’t need to be a technical expert to do jailbreaking,” he said<em>.</em> It took his team one day to <a href=\"https://www.bbc.com/news/articles/cmrergq3j7lgo\" target=\"_blank\" rel=\"noopener noreferrer\">break Kimi</a>.</p>\n<p>SpaceXAI, Anthropic, OpenAI, and Moonshot did not respond to a request for comment. </p>\n<p>The latest AI models have <a href=\"https://www.aisi.gov.uk/frontier-ai-trends-report#4-safeguards\" target=\"_blank\" rel=\"noopener noreferrer\">stronger safeguards</a>, particularly when it comes to biological misuse requests, but even these are not foolproof, according to the AI Security Institute, a U.K. government research organization. </p>\n<p>The danger became more real this September when <a href=\"https://www.anthropic.com/threat-intelligence-report-september-2026\" target=\"_blank\" rel=\"noopener noreferrer\">Anthropic reported five cases</a> where people tried to use its AI models in ways that could support biological weapons development. Bioweapons are now <a href=\"https://www.mi5.gov.uk/mi5-director-general-delivers-annual-threat-update\" target=\"_blank\" rel=\"noopener noreferrer\">the top AI misuse risk</a>, according to Ken McCallum, director general of MI5, the U.K.’s intelligence agency. “The misuse case to which I’d attach greatest weight – is AI’s potential to change the stakes on existing or even new bioweapons,” he said. </p>\n<p><strong>All-in-one health AI model</strong></p>\n<p>When Akogo founded MinoHealth Labs in 2016, he wasn’t worried about bioweapons. Rather, he wanted to make care available to all by solving Ghana’s health worker shortage using AI. </p>\n<p>That goal took Akogo to the edge of AI development in 2022, when his team began work on an LLM named Moremi <strong></strong>AI. A year later, they received $149,533 <a href=\"https://www.gatesfoundation.org/about/committed-grants/2023/12/inv-062536\" target=\"_blank\" rel=\"noopener noreferrer\">from the Gates Foundation</a> to build a <a href=\"https://gcgh.grandchallenges.org/grant/foundation-model-radiology\" target=\"_blank\" rel=\"noopener noreferrer\">foundation model</a> that can analyze medical images for radiologists. The model would eventually process both text and images, answer medical questions, help interpret scans, and draft reports. It would also help design drugs. </p>\n\t\t\n<p>The ambition is similar in scope to <strong></strong>top Silicon Valley labs such as OpenAI and Anthropic, Leo Anthony Celi, a principal research scientist at the MIT Laboratory of Computational Physiology, told <em>Rest of World.</em> In October 2025, Anthropic launched <strong></strong><a href=\"https://www.anthropic.com/news/claude-for-life-sciences\" target=\"_blank\" rel=\"noopener noreferrer\">Claude for Life Sciences</a>, and this April, Open AI launched <a href=\"https://openai.com/index/introducing-gpt-rosalind/\" target=\"_blank\" rel=\"noopener noreferrer\">GPT-Rosalind</a>. Both are AI tools developed to accelerate biology research and drug discovery. Investment in AI powered drug discovery reached $8.4 billion in 2025, more than double the $4.1 billion invested in 2023, according to a <a href=\"https://www.mckinsey.com/industries/life-sciences/our-insights/ai-drug-discovery-focusing-on-what-matters-most\" target=\"_blank\" rel=\"noopener noreferrer\">2026 McKinsey report</a>.</p>\n<p>MinoHealth has a fraction of these resources and a 20-member team working in a modest bungalow in Accra that is the <a href=\"https://www.wallpaper.com/architecture/letter-from-silicon-valley-inside-the-finest-tech-workspaces\" target=\"_blank\" rel=\"noopener noreferrer\">anti-thesis of Silicon Valley’s futuristic campuses</a>.</p>\n<p>In the early days, Akogo had sleepless nights. He worried his competitors were better funded, and had more talent. But he has since decided there is room for multiple companies working on specific use cases. </p>\n<p>“I have a small team of extremely capable people so if that means we’re punching above our weight, I guess … it’s just more exciting,” he said.</p>\n<p>When his team tested their model, Moremi Bio, in 2024 to see if it could be made to ignore safeguards, it took them only a few days, Akogo recalled. Few people back then knew that biology LLMs’ could have a dual purpose, so he decided to publish his findings. “To the best of our knowledge, [looking at published studies], this was the first time anyone was showing that LLMs specifically could design biological weapons,” he said.</p>\n<p>AI models shouldn’t be able to design potential bioweapons, Abdullahi said. “The whole idea of putting guardrails is that it should never really kind of get to that stage, so to speak.”</p>\n<p><strong>Synthesis</strong></p>\n<p>Bad actors could potentially send the bioweapon designs to DNA synthesis labs to make the molecules. Although some labs screen orders for potentially toxic sequences, this process could be hacked by a malicious actor using AI, Akogo said.</p>\n<p>In June, the heads of OpenAI, Anthropic, and Google DeepMind joined a call for U.S. lawmakers to <a href=\"https://prod-i.a.dj.com/public/resources/documents/dnaletter.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">make such checks mandatory</a>. </p>\n<p>Governments across Africa recognize that open-source frontier models have lowered the technical barrier to generate toxins, said Obuya from Kenya’s Ministry of Information, Communications and the Digital Economy. Cloud laboratories and AI models have created a need for regulation, she said. Intelligence agencies are setting up specialized desks to track threats at the “intersection of cyber defense and biology,” she said.</p>\n<p>As AI design tools develop, screening must keep pace, Sandra Roy, program manager at the International Gene Synthesis Consortium, a voluntary group of nucleic acid providers, told <em>Rest of World</em>. They support legislation that would mandate screening across the nucleic acid supply chain, she said. </p>\n<p>“We are also working with model developers to strengthen our ability to detect AI-designed sequences that may be engineered to evade screening, and we will keep updating our tools as the threat evolves,” she said. </p>\n<p> <strong>AI for healthcare</strong></p>\n<p>Moremi Bio is currently good at a few things. For instance, it has proposed hundreds of drug candidates for diseases such as cancer, tuberculosis, and dengue. The team is now working as <a href=\"https://nvi.gov.gh/notice/research-meets-manufacturing-eur-2-million-awarded-to-r-d-projects-for-vaccine-and-pharmaceutical-innovation-made-in-ghana\" target=\"_blank\" rel=\"noopener noreferrer\">part of a European Union-funded consortium</a> to develop monoclonal antibodies and diagnostics for mpox and malaria. The company is predominantly funded through sales of its AI system, Akogo said.<strong> </strong></p>\n<p>The promise of AI in healthcare and biology aside, Akogo continues to raise the alarm over AI risks, especially bioweapons. He believes the United Nations should set up a dedicated working group to study the risks of AI. He also suggested tighter controls over synthesis. His goal isn’t to scare people, but rather, to balance AI optimism with caution. </p>\n<p>“I think there’s several things we can do that could limit and minimize those dangers,” he said.</p>",
+      "fetchedAt": "2026-11-30T01:28:28.464Z"
+    },
+    {
+      "id": "aef15990ef",
+      "url": "https://daily.jstor.org/when-colorado-closed-its-border-to-new-mexico/",
+      "title": "When Colorado Closed Its Border to New Mexico - JSTOR Daily",
+      "source": "JSTOR Daily",
+      "author": "@JSTOR_Daily",
+      "category": "fun",
+      "wordCount": 732,
+      "minutes": 4,
+      "published": "2026-11-23T14:55:09.000Z",
+      "content": "<p>\n\t\t\t\t\t\t\t\tThe  icon indicates free access to the linked research on JSTOR.\n\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t<p>By the 1930s, the federal government was in charge of immigration, having centralized and formalized the ad hoc immigration regimes cities and states had developed during the nineteenth century. So it was news in April 1936, when Colorado Governor Edwin C. “Big Ed” Johnson declared martial law along the border with… the neighboring state of New Mexico. Johnson publicized his action as a blockade to stop a supposed “invasion” of “alien and indigent persons.”</p>\n<p>When his earlier proposal to set up concentration camps for Mexican immigrant workers, who were pressing for higher wages in the sugar beet industry, came to naught, he hit upon the border blockade gambit. Political scientist Monica W. Varsanyi writes of Johnson’s “<a href=\"https://www.jstor.org/stable/10.5406/jamerethnhist.40.1.0005?mag=when-colorado-closed-its-border-to-new-mexico\" target=\"_blank\" rel=\"noopener noreferrer\">classic example of political entrepreneurship</a>”:</p>\n<blockquote><p>Although his plans had little actual impact on Colorado’s agricultural labor market or welfare relief load, they resulted in an outpouring of public support, which he exploited in his successful run for the US Senate later in 1936.”</p></blockquote>\n<p>Beyond yet another precedent for the political benefits of racism and nativism, Johnson’s actions present a case study of racialization, the political and ideological process of race-making and the creation of color lines. The militarized race border between two US states, continues Varsanyi:</p>\n<blockquote><p>created circumstances in which the <em>social</em> boundary between who belonged and who fell outside of citizenship and belonging was both heightened and vigorously contested in this uniquely multi-ethnic region populated by Anglos, native-born Hispanics, Mexican immigrants, and Native Americans.</p></blockquote>\n<p>American citizenship had originally been granted to “free white” persons in the Naturalization Act of 1790. The territory conquered in the Mexican–American War added at least 80,000 people to the rolls of <a href=\"https://daily.jstor.org/the-treaty-of-guadalupe-hidalgo-annotated/\" target=\"_blank\" rel=\"noopener noreferrer\">American citizenship in 1848</a>. These Mexican Americans and their descendants therefore were considered white in federal law. But this was a precarious whiteness. In the Southwest, Mexican Americans were second-class citizens. Regardless of <em>de jure</em> law, Anglos did not see them as white and <a href=\"https://daily.jstor.org/the-untold-history-of-lynching-in-the-american-west/\" target=\"_blank\" rel=\"noopener noreferrer\">treated them accordingly</a>. “Juan Crow” segregation covered housing, education, and employment.</p>\n<p>Varsanyi quotes Colorado resident and US citizen Filigonio Arellano, “During wartime and when they need my vote, white people call me an American. If I need a loan, I am Spanish. And if I’m applying for a job they call me Mexican.”</p>\n<p>Nonetheless, Johnson’s blockade received a good bit of support from native-born Hispanics. These US citizens tried to distinguish themselves as “Spanish Americans” or “Hispanos” in opposition to Mexicans. “Spanish-speaking New Mexicans, elite and impoverished alike, rebuffed claims of <em>mestizo</em>, ‘impure,’ or ‘mixed’ blood by tracing their lineage back to Europe and Spain, not Mexico.”</p>\n\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t<h3><a href=\"https://daily.jstor.org/birth-of-a-national-immigration-policy/\" target=\"_blank\" rel=\"noopener noreferrer\">Birth of A National Immigration Policy</a></h3>\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\tFebruary 15, 2024\t\t\t\t</p>\n\t\t\t\t<p>Until the Civil War, regulating immigration to the US was left to individual states. That changed with Emancipation and the legal end of slavery.</p>\t\t\t\n\t\t\n<p>There was some “solidarity between Hispanic and Mexican workers, mainly within the labor movement and religious communities,” but otherwise little sense of a “pan ethnic/pan-Hispanic solidarity or ‘Mexicanness.’”</p>\n<p>Of course, to a racist, birthplace or citizenship hardly mattered. New Mexico residents who were US citizens who tried going north for work in Colorado’s sugar beet, railroad, mining, and sheep-herding industries, as they had for decades, found that they were classified as “aliens” and “Mexicans” and turned back.</p>\n\t\n\t\t<h4>Weekly Newsletter</h4>\n                \n\t\t\t\t\t\t\t<p>\"*\" indicates required fields</p>\n                        \n\t\n<p>The blockade only lasted eleven days. Pressure from the powerful sugar beet interests—who could not get white Coloradans to work under the industry’s brutal conditions—and rising tensions with New Mexico likely led Johnson to call it off. A marked increase in racism persisted long after, however.</p>\n<p>Johnson himself would go on to serve three terms in the US Senate before becoming Colorado governor again in 1955. On both <a href=\"https://en.wikipedia.org/wiki/Edwin_C._Johnson\" target=\"_blank\" rel=\"noopener noreferrer\">Wikipedia</a> and the <a href=\"https://www.coloradovirtuallibrary.org/resource-sharing/state-pubs-blog/colorados-governors-edwin-c-johnson/\" target=\"_blank\" rel=\"noopener noreferrer\">Colorado Virtual Library</a>, only a single senatorial achievement is highlighted: on the floor of the US Senate in 1950, he denounced Hollywood star <a href=\"https://daily.jstor.org/casablanca-at-75/\" target=\"_blank\" rel=\"noopener noreferrer\">Ingrid Bergman</a> as “a powerful influence for evil” and an “apostle of degradation” because of her extramarital affair with director <a href=\"https://daily.jstor.org/end-american-film-censorship/\" target=\"_blank\" rel=\"noopener noreferrer\">Roberto Rossellini</a>.</p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\n\t\t\t<h2>Resources</h2>\n\t\t\t<p>\n\t\t\t\tJSTOR is a digital library for scholars, researchers, and students. JSTOR Daily readers can access the original research behind our articles for free on JSTOR.\t\t\t</p>\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tBy: Monica W. Varsanyi \t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tJournal of American Ethnic History, Vol. 40, No. 1 (Fall 2020), pp. 5-39\t\t\t\t\t\t</p>\n\t\t\t\t\t\t<p>\n\t\t\t\t\t\t\tUniversity of Illinois Press on behalf of the Immigration &amp; Ethnic History Society\t\t\t\t\t\t</p>\n\t\t\t\t\t\n\t\t\n\t\n\t\t<h4>Get Our Newsletter</h4>\n                \n\t\t\t\t\t\t\t<p>\"*\" indicates required fields</p>",
+      "fetchedAt": "2026-11-28T02:03:26.518Z"
+    },
+    {
+      "id": "7ca478ce26",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/cyberleek-releases-executable-for-gta-6-xbox-build-leaked-last-week-the-torch-passes-to-the-open-source-recomp-and-emulation-projects/",
+      "title": "Cyberleek releases executable for GTA 6 Xbox build leaked last week: 'The torch passes to the open source recomp and emulation projects'",
+      "source": "PC Gamer",
+      "author": "Andy Chalk",
+      "category": "gaming",
+      "wordCount": 602,
+      "minutes": 3,
+      "published": "2026-11-23T17:54:30.000Z",
+      "content": "<p><a href=\"https://www.pcgamer.com/grand-theft-auto-6/\" target=\"_blank\" rel=\"noopener noreferrer\">Grand Theft Auto 6</a> leaker Cyberleek appears to have followed through on their threat to release the executable of the Xbox build of <a href=\"https://www.pcgamer.com/grand-theft-auto-6/\" target=\"_blank\" rel=\"noopener noreferrer\">GTA 6</a> they put into the wild last week, calling it \"an early Christmas gift\" for followers and explicitly linking the leak to efforts to recreate the game on PC: \"The torch passes to the open source recomp and emulation projects.\"</p><p>Cyberleek released a near-complete build of GTA 6 late last week, holding back only the main exe—the part that makes everything else run, basically—until either their crypto coin achieved a $15 million market cap, or November 23, whichever came first. The crypto missed badly, but time marches on, and so here we are.</p><p>The release of the exe, naturally, includes a call for more \"donations\" in its <a href=\"https://pastebin.com/raw/Ak4auAQv\" target=\"_blank\" rel=\"noopener noreferrer\">readme file</a> (via <a href=\"https://www.reddit.com/r/GamingLeaksAndRumours/comments/1y3jzqe/cyberleek_posted_the_gta_6_xbox_build_executable/?utm_source=ifttt\" target=\"_blank\" rel=\"noopener noreferrer\">Reddit</a>) which Cyberleek said will go toward a secretive project \"for the gamers.\" They also taunted Take-Two Interactive's efforts to <a href=\"https://www.pcgamer.com/games/grand-theft-auto/take-two-kicks-off-gta-6-leaker-hunt-with-subpoenas-demanding-records-from-microsoft-and-discord/\" target=\"_blank\" rel=\"noopener noreferrer\">track them down</a>: \"Months of takedowns, subpoenas and wallet tracing later, the hunt is still on and the uploads keep arriving. No budget makes a lock unbreakable, and no court order deletes what the internet already has.\"</p><p>Leaks in the game industry aren't anything new, but this case is unique: GTA 6, effectively the biggest videogame of all time, still hasn't been announced for PC, as is <a href=\"https://www.pcgamer.com/games/grand-theft-auto/theres-really-only-one-reason-for-rockstar-to-release-grand-theft-auto-6-later-on-pc/\" target=\"_blank\" rel=\"noopener noreferrer\">Take-Two's way</a>. But the advent of AI means the game could be emulated on our platform far more quickly than was possible in the past—some modders estimated it could happen within a week.</p><p>One of the leads on the Leonida recomp project predicted that things will start to move quickly from here:</p><p>At the same time, Shayder tempered expectations in a message on the Leonida Discord, saying \"it will take at least a week\" for the project to reach the point where GTA will be playable on PC.</p><p>How that unofficial emulated made-with-AI build would compare to the real deal is an open question, and I strongly suspect the answer will be \"not well,\" but even just having something GTA 6-ish playable on PC is a headache that I'm pretty sure Take-Two would rather not have to deal with. I also wonder whether it will prompt Take-Two to release GTA 6 on PC more quickly than it has with previous releases. A rumor to that effect <a href=\"https://www.pcgamer.com/games/grand-theft-auto/report-claims-grand-theft-auto-6-will-launch-on-pc-sooner-than-anyone-expected/\" target=\"_blank\" rel=\"noopener noreferrer\">surfaced in October</a> and I had serious doubts, but it's possible that ongoing emulation efforts will expedite its arrival..</p>\n\n<p>The biggest gaming news, reviews and hardware deals</p>\n\n<p>Keep up to date with the most important stories and the best deals, as picked by the PC Gamer team.</p>\n\n<p>I haven't verified whether the released exe is legit, but the previously-released material appears to be and the general consensus is that this is too. And with that, I will remind you (yes, again) that software piracy is illegal, and shady files from strangers on the internet can contain malware.</p>\n\n<p>Andy has been gaming on PCs from the very beginning, starting as a youngster with text adventures and primitive action games on a cassette-based TRS80. From there he graduated to the glory days of Sierra Online adventures and Microprose sims, ran a local BBS, learned how to build PCs, and developed a longstanding love of RPGs, immersive sims, and shooters. He began writing videogame news in 2007 for The Escapist and somehow managed to avoid getting fired until 2014, when he joined the storied ranks of PC Gamer. He covers all aspects of the industry, from new game announcements and patch notes to legal disputes, Twitch beefs, esports, and Henry Cavill. Lots of Henry Cavill.</p>",
+      "fetchedAt": "2026-11-26T02:17:59.470Z"
+    },
+    {
+      "id": "aa09a0ba78",
+      "url": "https://www.wired.com/story/wired-yearbook-2026-ms-rachel/",
+      "title": "Ms. Rachel Is for Littles. Her Best Lessons This Year Were Meant for Adults",
+      "source": "Wired",
+      "author": "@wired",
+      "category": "tech",
+      "wordCount": 726,
+      "minutes": 4,
+      "published": "2026-11-17T11:00:00.000Z",
+      "content": "<p>Rachel Accurso, better known by her stage name <a href=\"https://www.wired.com/video/watch/autocomplete-interview-ms-rachel\" target=\"_blank\" rel=\"noopener noreferrer\">Ms. Rachel</a>, specializes in making videos for babies and toddlers. She started as a <a href=\"https://www.wired.com/story/future-of-childrens-television-youtube-roblox/\" target=\"_blank\" rel=\"noopener noreferrer\">DIY creator</a> on <a href=\"https://www.wired.com/tag/youtube/\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube</a>, working with her musician husband Aron and shooting around New York on a shoestring budget. To an adult with a fully formed frontal lobe, her videos can be, well, a bit much: a whole lot of close-ups on Accurso’s mouth making shapes, cutesy stomp-clap sessions, and winsome nursery rhymes.</p><p>To children, though, the videos are a portal into a temporary bliss state so powerful that many parents have come to view Accurso as a quasi-­mythical figure. She has racked up billions of views and gained so many fervent fans that she inked a juicy deal with <a href=\"https://www.wired.com/tag/netflix/\" target=\"_blank\" rel=\"noopener noreferrer\">Netflix</a> last year, cementing her status as the biggest star in digital children’s entertainment. This fall, she released her first album, <em>I’m So Happy</em>, and she sells a slate of branded toys and picture books. But when people look back on 2026, they’ll likely remember Ms. Rachel for something unrelated to her kid-centric empire: offering an example, for adults, of how to be a good person.</p><p>Accurso speaks in a singsong voice when she’s performing in her trademark denim overalls and bubblegum-pink shirt. The former preschool music teacher started out hoping to create videos to help her son communicate, focusing on sign language, repetition, and other strategies employed by language development specialists. The saccharine voice is part of it. Research indicates that speaking in high-pitched, rhythmic patterns best spurs imitations from kids.</p><p>But this cotton-candy tone belies the convictions that drive Accurso professionally and personally. She is perhaps the single staunchest celebrity advocate for children and has faced fierce criticism for her advocacy on behalf of Palestinian kids. On her show, she has featured children like Rahaf Saed, a toddler who became a double amputee after an Israeli air strike hit her home in Gaza. At an awards ceremony, Accurso wore a dress embroidered with artwork from Gazan children. Recently, she pledged $1 million to the Palestinian Children’s Relief Fund; she’s gone so far as to insist that all of her collaborators speak on the issue and has called out celebrities who fail to do so.</p><p>She’s often compared to Mr. Rogers, but Accurso is as much an inheritor of Jane Fonda’s activist mantle. Blowback to her advocacy has been intense—pro-Israel groups have accused Accurso of antisemitism. One of these groups even wrote to Florida’s attorney general, asking for Accurso to be investigated as a potential “foreign agent” spewing “Hamas-aligned propaganda.” None of this has deterred her from speaking out. “I would risk everything, and I will risk my career over and over to stand up” for kids, she said in a radio interview last year.</p><p>Accurso’s willingness to duke it out doesn’t end with Gaza. She has weathered right-wing ire for employing nonbinary performer Jules Hoffman, for celebrating Pride Month, and for speaking out against ICE. She helped draw attention to the plight of a nonverbal 5-year-old imprisoned at a South Texas detention center by featuring a Zoom call with him on her social media. An immigration lawyer saw Accurso’s post and connected with the boy’s family, helping secure his release. “We need to put children’s lives and human lives before our hesitations,” Accurso said in an interview about her activism around ICE detentions. “I just urge everyone, especially those with huge platforms and privilege, to speak out.” For her efforts, Fox News described Accurso as “really sinister.”</p><p>Talk to anyone who has encountered Accurso in person and they’re likely to share a glowing story about how lovely she is. I’ll add mine to the pile. A few years ago, when I interviewed her for a story about YouTube and children’s television, I was bleary-eyed on Zoom after a long night with a teething baby. I mentioned that my then 1-year-old adored her videos, especially a song she sings about hopping bunnies, and that I’d sung it to him at night. A few weeks later, I got an email from Accurso. It had a video attached; she’d made my son a personalized sing-along, making sure to say his name repeatedly during the Bunny Hop song so he knew it was something special, just for him.</p><p><em>What did we miss? Tell us about your favorite moments of 2026 in the comments below.</em></p>",
+      "fetchedAt": "2026-11-25T07:21:00.120Z"
+    },
+    {
+      "id": "ede27768ab",
+      "url": "https://www.newyorker.com/magazine/2026/11/30/letters-from-the-november-30-and-december-7-2026-issue",
+      "title": "Letters from Our Readers",
+      "source": "The New Yorker",
+      "author": "@NewYorker",
+      "category": "fun",
+      "wordCount": 892,
+      "minutes": 4,
+      "published": "2026-11-23T11:00:00.000Z",
+      "content": "<h2>Game Changers</h2><p>With the Golden State Valkyries shattering records in the W.N.B.A. last season, <em>The New Yorker’s</em> decision to put the Knicks on a recent cover is a missed opportunity (“<a href=\"https://www.newyorker.com/culture/cover-story/cover-story-2026-10-26\" target=\"_blank\" rel=\"noopener noreferrer\">Make It Two</a>,” October 26th).</p><p>The Valkyries, in their inaugural season, in 2025, posted a 23–21 record and became the only W.N.B.A. team to reach the playoffs in its first year. In 2026, they improved to 32–12; earned the league’s No. 2 playoff seed; swept the defending champions in the semifinals; and advanced to the Finals. No expansion team has ever reached the Finals so quickly.</p><p>Their success extends beyond the scoreboard. The Valkyries have sold out all of their regular-season home games, averaging 18,064 fans per game—the same reported average attendance as their arena mates, the Warriors, during the 2025-26 N.B.A. season. With more than twelve thousand season-ticket holders and an apparent renewal rate exceeding ninety per cent for 2027, the popularity of the Valkyries is not a passing novelty but a testament to the growing cultural power of women’s sports.</p><p>Of course, the Knicks have a storied legacy. But why default to familiar heroes when history is being made before our eyes? The Valkyries are building a legacy in record time, and they deserve our attention. Give them their moment. Better yet, give them the cover.</p><p><em>Rebecca North</em><br /><em>San Anselmo, Calif.</em></p><h2>Too Big to Fail</h2><p>I can’t help but feel that Justin Chang’s review of Javier Ambrossi and Javier Calvo’s “La Bola Negra” misses the point of the film (<a href=\"https://www.newyorker.com/culture/the-current-cinema/the-insistent-monumentality-of-la-bola-negra\" target=\"_blank\" rel=\"noopener noreferrer\">The Current Cinema</a>, November 3rd). Chang rightfully traces the film’s queer art-house DNA, but there’s another touchstone: “Titanic” (1997). Ambrossi and Calvo have made this comparison, albeit jokingly, and a character in the film even pays homage to old Rose: “The heart of a faggot is an ocean full of secrets.”</p><p>Viewed through this lens, the monumentality of “La Bola Negra” makes far more sense. What Chang sees as a failure to fully realize the movie’s characters I see as a distinct way to bring them to life. The film pushes us to feel the characters’ longing instead of trying to rationalize it. No one asks that Jack’s psychology justify his self-sacrificing love for Rose; we simply understand his affection. So why should the character Sebastián need any more explanation to trumpet “his agony to the skies”? He has no choice but to do so, because the world in which he exists won’t allow him to express his anguish in any other way.</p><p>The film invites us to experience queer love on an epic scale. And, frankly, if the straights can have “Titanic,” why can’t the gays have “La Bola Negra”?</p><p><em>Michael Filocamo</em><br /><em>London, England</em></p><h2>Ahead of the Curve</h2><p>Rivka Galchen, in her piece on A.I. and mathematics, explains that math is perceived as often “leading to all sorts of unexpected applications, like public-key cryptography and G.P.S.” (“<a href=\"https://www.newyorker.com/magazine/2026/11/09/the-year-math-changed-forever\" target=\"_blank\" rel=\"noopener noreferrer\">Proof of Concept</a>,” November 9th). But the mathematician John Urschel, Galchen writes, insists that instrumental justifications of math have “never been true.” His assertion conflates two claims about such justifications: that they don’t motivate mathematicians, and that they aren’t in the interest of the general public. The former is correct. The latter is not.</p><p>The returns on fundamental research are heavy-tailed: most ventures produce nothing practical, but the few that do pay for the enterprise many times over. The applications Galchen mentions are textbook examples. Number theory, which underlies cryptography, was famously praised for its uselessness by G. H. Hardy. Bernhard Riemann developed the geometry upon which G.P.S. rests decades before general relativity pointed toward any practical use for his work.</p><p>Revolutionary advancements depend on the willingness of researchers to investigate fundamental structures—suggested by, but often abstracted significantly from, tangible phenomena—for the wholly quixotic reasons Urschel describes, because problems chosen for foreseeable uses yield only foreseeable uses. With funding hanging in the balance, and A.I. creating increasing pressure against it, it’s critical to emphasize this.</p><p><em>Mihir Goyal</em><br /><em>Singapore</em></p><h2>The Good Fight</h2><p>“The next Congress will succeed not through an obsession with retribution and punishment but by delivering on the myriad hopes and demands of the voters who elected its members,” David Remnick writes, in his recent <a href=\"https://www.newyorker.com/magazine/2026/11/16/breaking-the-decade-long-trump-fever\" target=\"_blank\" rel=\"noopener noreferrer\">Comment</a> (November 16th). Congress must certainly deliver on the hopes of voters, but accountability is not retribution, and enforcing the law isn’t incompatible with improving people’s lives.</p><p>Calls to turn the page run the risk of enabling impunity. President Barack Obama’s decision, upon his election, to “look forward” rather than to launch an investigation into the potential wrongdoings of the George W. Bush Administration set a troubling precedent and probably contributed to the resurgence of the Republican Party in 2010, 2016, and 2024.</p><p>Congress can pursue a constructive agenda while still examining abuses and insuring that individuals and institutions are brought to justice. Upholding the rule of law would itself be a positive change, and one that voters have every reason to demand.</p><p><em>Donald A. Smith</em><br /><em>Mercer Island, Wash.</em></p><p>•</p><p><em>Letters should be sent with the writer’s name, address, and daytime phone number via e-mail to <a>themail@newyorker.com</a>. Letters may be edited for length and clarity, and may be published in any medium. We regret that owing to the volume of correspondence we cannot reply to every letter.</em></p>",
+      "fetchedAt": "2026-11-25T07:20:59.704Z"
+    }
+  ],
+  "feedHealth": {
+    "Ars Technica": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 20
+    },
+    "The Verge": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 10
+    },
+    "Wired": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 60
+    },
+    "TechCrunch": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 20
+    },
+    "Rest of World": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 12
+    },
+    "Hacker News Best": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 30
+    },
+    "SCOTUSblog": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 25
+    },
+    "Harvard Law Review": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 10
+    },
+    "The Volokh Conspiracy": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 48
+    },
+    "Lawfare": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 5
+    },
+    "PC Gamer": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 50
+    },
+    "Polygon": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 10
+    },
+    "Rock Paper Shotgun": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 100
+    },
+    "Eurogamer": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 100
+    },
+    "The New Yorker": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 50
+    },
+    "The Conversation": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 50
+    },
+    "JSTOR Daily": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 10
+    },
+    "Psyche": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 20
+    },
+    "Nautilus": {
+      "consecutiveFailures": 0,
+      "lastOk": "2026-12-05",
+      "lastItems": 10
+    }
+  },
+  "categoryMisses": {
+    "tech": 0,
+    "law": 0,
+    "gaming": 0,
+    "fun": 0
+  },
+  "lastRun": {
+    "date": "2026-12-05",
+    "startedAt": "2026-12-05T01:55:41.892Z",
+    "durationMs": 3645,
+    "articles": [
+      {
+        "category": "tech",
+        "source": "Rest of World",
+        "words": 1089,
+        "title": "The myth of the shutdown-proof satellite network"
+      },
+      {
+        "category": "law",
+        "source": "The Volokh Conspiracy",
+        "words": 911,
+        "title": "Excessive Fines and Jouppi v. Alaska - A Response to Paul Cassell"
+      },
+      {
+        "category": "gaming",
+        "source": "Polygon",
+        "words": 855,
+        "title": "Two of D&D’s Missing Species Return in a New Forgotten Realms Book"
+      },
+      {
+        "category": "fun",
+        "source": "The Conversation",
+        "words": 1062,
+        "title": "How to save the Congo Basin’s tropical forests from the wildfire fate of the Amazon"
+      }
+    ],
+    "missedCategories": [],
+    "attempts": {
+      "tech": {
+        "candidates": 113,
+        "attempts": 2,
+        "failures": 0,
+        "outOfRange": 1
+      },
+      "law": {
+        "candidates": 64,
+        "attempts": 2,
+        "failures": 0,
+        "outOfRange": 0
+      },
+      "gaming": {
+        "candidates": 252,
+        "attempts": 2,
+        "failures": 0,
+        "outOfRange": 1
+      },
+      "fun": {
+        "candidates": 135,
+        "attempts": 2,
+        "failures": 0,
+        "outOfRange": 0
+      }
+    },
+    "feeds": [
+      {
+        "name": "Ars Technica",
+        "ok": true,
+        "items": 20,
+        "error": null
+      },
+      {
+        "name": "The Verge",
+        "ok": true,
+        "items": 10,
+        "error": null
+      },
+      {
+        "name": "Wired",
+        "ok": true,
+        "items": 60,
+        "error": null
+      },
+      {
+        "name": "TechCrunch",
+        "ok": true,
+        "items": 20,
+        "error": null
+      },
+      {
+        "name": "Rest of World",
+        "ok": true,
+        "items": 12,
+        "error": null
+      },
+      {
+        "name": "Hacker News Best",
+        "ok": true,
+        "items": 30,
+        "error": null
+      },
+      {
+        "name": "SCOTUSblog",
+        "ok": true,
+        "items": 25,
+        "error": null
+      },
+      {
+        "name": "Harvard Law Review",
+        "ok": true,
+        "items": 10,
+        "error": null
+      },
+      {
+        "name": "The Volokh Conspiracy",
+        "ok": true,
+        "items": 48,
+        "error": null
+      },
+      {
+        "name": "Lawfare",
+        "ok": true,
+        "items": 5,
+        "error": null
+      },
+      {
+        "name": "PC Gamer",
+        "ok": true,
+        "items": 50,
+        "error": null
+      },
+      {
+        "name": "Polygon",
+        "ok": true,
+        "items": 10,
+        "error": null
+      },
+      {
+        "name": "Rock Paper Shotgun",
+        "ok": true,
+        "items": 100,
+        "error": null
+      },
+      {
+        "name": "Eurogamer",
+        "ok": true,
+        "items": 100,
+        "error": null
+      },
+      {
+        "name": "The New Yorker",
+        "ok": true,
+        "items": 50,
+        "error": null
+      },
+      {
+        "name": "The Conversation",
+        "ok": true,
+        "items": 50,
+        "error": null
+      },
+      {
+        "name": "JSTOR Daily",
+        "ok": true,
+        "items": 10,
+        "error": null
+      },
+      {
+        "name": "Psyche",
+        "ok": true,
+        "items": 20,
+        "error": null
+      },
+      {
+        "name": "Nautilus",
+        "ok": true,
+        "items": 10,
+        "error": null
+      }
+    ],
+    "buffer": 11,
+    "ok": true
+  }
+}
